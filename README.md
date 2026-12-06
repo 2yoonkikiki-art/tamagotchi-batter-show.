@@ -1,11 +1,9 @@
-# tamagotchi-batter-show.
+# Tamagotchi Paradise Battery Overlay Patcher
 
-This project adds a small battery overlay to compatible 16 MiB Tamagotchi Paradise / Neon Planets ROMs.
+A small battery overlay patcher for supported 16 MiB Tamagotchi Paradise / Neon Planets ROM layouts.
 
-## Battery Overlay Patcher
+The Windows GUI adds voltage, percent, and a compact battery icon, with color and position controls. It saves a new patched BIN and preserves the selected source ROM.
 
-The Windows GUI lets you choose voltage, percentage, and a tiny battery icon independently. You can also choose automatic battery-level colors or a fixed palette color, and set the overlay position. It saves a new patched BIN and leaves the selected input ROM unchanged.
+The UI has Korean and English translations and a selector listing 80 requested language names; untranslated choices currently fall back to English. Advanced tools show ROM metadata and support hex range reads and partial writes to a separate output BIN. This project is a focused patcher, not a replacement for ParaLab's full ROM-editing feature set.
 
-Open [`BatteryOverlayPatcher/README_KO.md`](BatteryOverlayPatcher/README_KO.md) for setup and usage. The patcher needs Python 3, Tkinter, and Keystone (`py -3 -m pip install -r BatteryOverlayPatcher/requirements.txt`). Run `BatteryOverlayPatcher/run_battery_patcher.bat` to launch it.
-
-The patcher checks the ROM size, text hook, font layout, and free patch area before writing. It only supports compatible ROM builds with those exact structures. Emulator/device display behavior should be verified after patching.
+See [`BatteryOverlayPatcher/README_KO.md`](BatteryOverlayPatcher/README_KO.md) for setup and use.

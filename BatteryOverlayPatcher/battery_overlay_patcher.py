@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import hashlib
-import struct
+from dataclasses import dataclass
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
@@ -17,15 +17,39 @@ TEMPLATE = APP_DIR / "battery_payload_template.S"
 ROM_SIZE = 0x1000000
 XIP_BASE = 0x10000000
 XIP_BIAS = 0x11000
-RESET_XIP = 0x1007B9EC
-RESET_OFF = RESET_XIP - XIP_BASE + XIP_BIAS
 RESET_ORIG = bytes.fromhex("45f2a440c1f60000002101807047")
-CODE_XIP = 0x100A7400
-CODE_OFF = CODE_XIP - XIP_BASE + XIP_BIAS
-FMT_XIP = 0x100A7800
-FMT_OFF = FMT_XIP - XIP_BASE + XIP_BIAS
-FREE_START, FREE_END = 0xB8300, 0xB89C8
-FONT_BASE = 0xB0C68
+RESET_SHORT = bytes.fromhex("002101807047")
+FONT_HEADER = bytes.fromhex("000000000701000208080000010111100000180098000000")
+XIP_SCAN_END = 0x110000
+CODE_FMT_GAP = 0x300
+FMT_USED = 0x48
+LANG = {
+    "ko": {"title":"Neon Planets 배터리 표시 패처","subtitle":"ROM을 열고 항목을 고른 뒤 새 BIN 파일로 저장하세요.","files":"ROM 파일","input":"입력 ROM","output":"출력 ROM","browse":"찾기…","save":"저장 위치…","items":"표시 항목","voltage":"전압 (V)","percent":"배터리 퍼센트 (%)","icon":"배터리 아이콘","shape":"모양과 위치","color":"색상","auto":"자동 (배터리 잔량)","preview":"미리 보기 (샘플 잔량 61%)","compat":"지원되는 16 MiB Paradise 계열 ROM을 자동 탐지합니다. 고급 모드에서 정보 확인 및 부분 읽기·쓰기를 할 수 있습니다.","make":"배터리 표시 BIN 만들기","advanced":"고급 모드…","language":"언어","status":"원본 ROM을 선택하면 출력 파일 이름을 자동으로 제안합니다.","need":"표시 항목을 하나 이상 선택하세요.","position":"위치","preview_color":"색상 미리보기","window":"고급 ROM 도구","info":"ROM 정보","read":"범위 읽기","write":"부분 쓰기","offset":"오프셋 (hex)","length":"길이 (hex)","bytes":"바이트 (hex, 공백 구분)","readbtn":"읽기","writebtn":"새 파일로 부분 쓰기","dest":"출력 파일","choose":"찾기…","preserve":"원본 파일은 그대로 둡니다. 쓰기 결과는 새 BIN 파일로 저장하세요.","select":"ROM을 먼저 선택하세요.","unknown":"아직 인식되지 않는 ROM 레이아웃입니다."},
+    "en": {"title":"Neon Planets Battery Overlay Patcher","subtitle":"Open a ROM, choose the overlay, and save it as a new BIN file.","files":"ROM files","input":"Input ROM","output":"Output ROM","browse":"Browse…","save":"Save as…","items":"Overlay items","voltage":"Voltage (V)","percent":"Battery percent (%)","icon":"Battery icon","shape":"Style and position","color":"Color","auto":"Auto (battery level)","preview":"Preview (sample level 61%)","compat":"Automatically detects supported 16 MiB Paradise ROM layouts. Use Advanced for ROM info and partial read/write.","make":"Create battery overlay BIN","advanced":"Advanced…","language":"Language","status":"Choose a ROM to suggest an output filename.","need":"Select at least one overlay item.","position":"Position","preview_color":"Color preview","window":"Advanced ROM tools","info":"ROM information","read":"Read range","write":"Partial write","offset":"Offset (hex)","length":"Length (hex)","bytes":"Bytes (hex, space separated)","readbtn":"Read","writebtn":"Write range to new file","dest":"Output file","choose":"Browse…","preserve":"The input ROM stays unchanged. Partial writes are saved to a new BIN file.","select":"Select a ROM first.","unknown":"This ROM layout is not recognized yet."}
+}
+LANGUAGES = {
+    "한국어":"ko", "English":"en", "Español":"es", "Français":"fr", "Português":"pt", "Русский":"ru", "Deutsch":"de", "Italiano":"it", "Polski":"pl", "Українська":"uk", "Română":"ro", "Nederlands":"nl", "Ελληνικά":"el", "Čeština":"cs", "Svenska":"sv", "Magyar":"hu", "Беларуская":"be", "Српски":"sr", "Hrvatski":"hr", "Български":"bg", "Dansk":"da", "Suomi":"fi", "Slovenčina":"sk", "Norsk":"no", "Shqip":"sq",
+    "中文（普通话）":"zh", "粵語":"yue", "吴语":"wuu", "閩南語":"nan", "晋语":"cjy", "客家話":"hak", "日本語":"ja", "Bahasa Indonesia":"id", "Bahasa Melayu":"ms", "Tiếng Việt":"vi", "ไทย":"th", "မြန်မာ":"my", "Filipino":"fil", "Basa Jawa":"jv", "Basa Sunda":"su", "ភាសាខ្មែរ":"km", "ລາວ":"lo",
+    "हिन्दी":"hi", "বাংলা":"bn", "اردو":"ur", "ਪੰਜਾਬੀ":"pa", "मराठी":"mr", "తెలుగు":"te", "தமிழ்":"ta", "ગુજરાતી":"gu", "भोजपुरी":"bho", "ಕನ್ನಡ":"kn", "മലയാളം":"ml", "ଓଡ଼ିଆ":"or", "मैथिली":"mai", "سنڌي":"sd", "नेपाली":"ne", "සිංහල":"si",
+    "العربية":"ar", "فارسی":"fa", "Türkçe":"tr", "پښتو":"ps", "Kurdî":"ku", "Oʻzbekcha":"uz", "Azərbaycanca":"az", "Қазақша":"kk", "עברית":"he", "ქართული":"ka", "Kiswahili":"sw", "Hausa":"ha", "Yorùbá":"yo", "Igbo":"ig", "አማርኛ":"am", "Afaan Oromoo":"om", "isiZulu":"zu", "Soomaali":"so", "Fulfulde":"ff", "isiXhosa":"xh", "Malagasy":"mg", "Ikinyarwanda":"rw"
+}
+
+
+@dataclass(frozen=True)
+class RomProfile:
+    name: str
+    reset_off: int
+    reset_xip: int
+    reset_len: int
+    render_xip: int
+    count_addr: int
+    font_base: int
+    pixel_offset: int
+    code_off: int
+    code_xip: int
+    fmt_off: int
+    fmt_xip: int
+    free_end: int
 
 PALETTES = {
     "Red": (2, "#ef2d3d"),
@@ -37,7 +61,7 @@ PALETTES = {
 
 
 def _color_code(mode: str, suffix: str) -> str:
-    if mode != "Auto (battery level)":
+    if mode not in ("Auto (battery level)", "자동 (배터리 잔량)"):
         idx = PALETTES[mode][0]
         return f"    movs r2, #{idx}\n"
     return f"""    ldr r0, [sp, #8]
@@ -62,7 +86,8 @@ color_ready_{suffix}:
 
 
 def make_draw_body(show_voltage: bool, show_percent: bool, show_icon: bool,
-                   color_mode: str, x: int, y: int) -> tuple[str, str]:
+                   color_mode: str, x: int, y: int,
+                   fmt_xip: int, render_xip: int) -> tuple[str, str]:
     """Return Thumb assembly for the frame draw and icon pointer table."""
     lines = [
         "    ldr r4, lit_scratch",
@@ -235,10 +260,10 @@ def make_draw_body(show_voltage: bool, show_percent: bool, show_icon: bool,
             f"    movs r0, #{x}",
             f"    movs r1, #{y}",
             "    movs r3, #0",
-            "    bl 0x1007B8D4",
+            f"    bl 0x{render_xip:08X}",
         ]
         icon_table = "lit_icon_table: .word " + ", ".join(
-            f"0x{FMT_XIP + 0x20 + state * 8:08X}" for state in range(5)
+            f"0x{fmt_xip + 0x20 + state * 8:08X}" for state in range(5)
         )
 
     if show_voltage or show_percent:
@@ -253,7 +278,7 @@ def make_draw_body(show_voltage: bool, show_percent: bool, show_icon: bool,
             f"    movs r0, #{text_x}",
             f"    movs r1, #{y}",
             "    movs r3, #0",
-            "    bl 0x1007B8D4",
+            f"    bl 0x{render_xip:08X}",
         ]
     lines += ["    add sp, #12", "    pop {r4, r5, r6, r7, pc}"]
     return "\n".join(lines) + "\n", icon_table
@@ -294,32 +319,69 @@ def make_icon_tiles() -> list[bytes]:
     return tiles
 
 
-def find_free_glyph_run(data: bytearray, count: int) -> int:
+def detect_profile(data: bytearray) -> RomProfile:
+    if len(data) != ROM_SIZE:
+        raise ValueError(f"16 MiB ROM required; got {len(data):,} bytes")
+    font_hits = []
+    start = 0
+    while (pos := data.find(FONT_HEADER, start)) >= 0:
+        font_hits.append(pos)
+        start = pos + 1
+    if len(font_hits) != 1:
+        raise ValueError("Could not uniquely identify a supported ROM font layout.")
+    font_base = font_hits[0]
+    pixel_offset = int.from_bytes(data[font_base + 20:font_base + 22], "little")
+    if pixel_offset != 0x98:
+        raise ValueError("Unsupported font tile layout.")
+
+    variants = ((RESET_ORIG, 14, 0x180054A4, "Neon Planets v0.3.33 family"),
+                (RESET_SHORT, 6, 0x18005D28, "Paradise regional family"))
+    found = []
+    for sig, sig_len, count_addr, name in variants:
+        hits, at = [], 0
+        while (pos := data.find(sig, at, XIP_SCAN_END)) >= 0:
+            if 0x70000 <= pos < XIP_SCAN_END:
+                hits.append(pos)
+            at = pos + 1
+        if len(hits) >= 2 and (sig == RESET_ORIG or data[hits[1] + sig_len:hits[1] + sig_len + 2] == bytes.fromhex("2DE9")):
+            hook = hits[0]
+            render_off = hits[1] + sig_len
+            found.append((hook, sig_len, count_addr, name, render_off))
+    if not found:
+        raise ValueError("ROM hook signature is unknown; this ROM is not supported yet.")
+    # The long reset signature contains the short one at an offset; prefer it.
+    hook, reset_len, count_addr, name, render_off = max(found, key=lambda item: item[1])
+    render_xip = XIP_BASE + render_off - XIP_BIAS
+    glyph_end = font_base + pixel_offset + 0x1C0 * 16
+    # Find erased flash after glyph data, before the cartridge's main data region.
+    code_off = (glyph_end + 3) & ~3
+    while code_off + CODE_FMT_GAP + FMT_USED <= XIP_SCAN_END:
+        if all(b == 0xFF for b in data[code_off:code_off + CODE_FMT_GAP + FMT_USED]):
+            break
+        code_off += 4
+    else:
+        raise ValueError("No safe erased ROM region was found for the patch.")
+    return RomProfile(name, hook, XIP_BASE + hook - XIP_BIAS, reset_len,
+                      render_xip, count_addr, font_base, pixel_offset,
+                      code_off, XIP_BASE + code_off - XIP_BIAS,
+                      code_off + CODE_FMT_GAP,
+                      XIP_BASE + code_off + CODE_FMT_GAP - XIP_BIAS,
+                      code_off + CODE_FMT_GAP + FMT_USED)
+
+
+def find_free_glyph_run(data: bytearray, profile: RomProfile, count: int) -> int:
     # The game's UTF-8 path maps U+3040..U+30FF to glyph slots 0x100..0x1BF.
-    pixel_offset = int.from_bytes(data[FONT_BASE + 20:FONT_BASE + 22], "little")
     first, last = 0x100, 0x1BF
     for base in range(first, last - count + 2):
-        start = FONT_BASE + pixel_offset + base * 16
+        start = profile.font_base + profile.pixel_offset + base * 16
         end = start + count * 16
         if end <= len(data) and not any(data[start:end]):
             return base
     raise ValueError("아이콘용 빈 글리프 10개를 찾지 못했습니다. 이 ROM에서는 아이콘 옵션을 사용할 수 없습니다.")
 
 
-def validate_rom(data: bytearray) -> None:
-    if len(data) != ROM_SIZE:
-        raise ValueError(f"16 MiB ROM이 아닙니다. 파일 크기: {len(data):,} bytes")
-    current = bytes(data[RESET_OFF:RESET_OFF + len(RESET_ORIG)])
-    if current != RESET_ORIG:
-        raise ValueError("지원하지 않는 ROM이거나 이미 패치된 ROM입니다. 원본 Neon Planets ROM을 선택해 주세요.")
-    gap = data[FREE_START:FREE_END]
-    if not (all(x == 0xFF for x in gap) or all(x == 0x00 for x in gap)):
-        raise ValueError("ROM의 패치 공간이 비어 있지 않습니다. 이 ROM 버전은 아직 지원하지 않습니다.")
-    hdr = data[FONT_BASE:FONT_BASE + 24]
-    if (len(hdr) != 24 or hdr[5] != 1 or
-            int.from_bytes(hdr[6:8], "little") != 512 or hdr[8:10] != b"\x08\x08" or
-            int.from_bytes(hdr[20:22], "little") != 0x98):
-        raise ValueError("ROM의 글꼴 구조가 예상한 Neon Planets 형식과 다릅니다.")
+def validate_rom(data: bytearray) -> RomProfile:
+    return detect_profile(data)
 
 
 def build_rom(input_path: Path, output_path: Path, show_voltage: bool,
@@ -336,35 +398,35 @@ def build_rom(input_path: Path, output_path: Path, show_voltage: bool,
         raise ValueError("출력 파일은 입력 ROM과 다른 이름으로 저장해야 합니다.")
 
     data = bytearray(input_path.read_bytes())
-    validate_rom(data)
+    profile = validate_rom(data)
     source = TEMPLATE.read_text(encoding="utf-8")
-    draw_body, icon_table = make_draw_body(show_voltage, show_percent, show_icon, color_mode, x, y)
+    draw_body, icon_table = make_draw_body(show_voltage, show_percent, show_icon, color_mode, x, y,
+                                           profile.fmt_xip, profile.render_xip)
     source = source.replace("@@DRAW_BODY@@", draw_body)
     source = source.replace("@@ICON_TABLE@@", icon_table)
-    encoded, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB).asm(source, addr=CODE_XIP)
+    source = source.replace("0x180054A4", f"0x{profile.count_addr:08X}")
+    source = source.replace("0x100A7800", f"0x{profile.fmt_xip:08X}")
+    encoded, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB).asm(source, addr=profile.code_xip)
     payload = bytes(encoded)
-    if not payload or CODE_OFF + len(payload) > FMT_OFF:
+    if not payload or len(payload) > CODE_FMT_GAP:
         raise ValueError("생성된 패치 코드가 ROM의 빈 공간에 들어가지 않습니다.")
-    branch, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB).asm(f"b.w 0x{CODE_XIP:X}", addr=RESET_XIP)
+    branch, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB).asm(f"b.w 0x{profile.code_xip:X}", addr=profile.reset_xip)
     fmt = b"%s\0"
-    data[CODE_OFF:CODE_OFF + len(payload)] = payload
-    data[RESET_OFF:RESET_OFF + 4] = bytes(branch)
-    data[FMT_OFF:FMT_OFF + len(fmt)] = fmt
+    data[profile.code_off:profile.code_off + len(payload)] = payload
+    data[profile.reset_off:profile.reset_off + 4] = bytes(branch)
+    data[profile.fmt_off:profile.fmt_off + len(fmt)] = fmt
 
     if show_icon:
-        glyph_base = find_free_glyph_run(data, 10)
-        pixel_offset = int.from_bytes(data[FONT_BASE + 20:FONT_BASE + 22], "little")
+        glyph_base = find_free_glyph_run(data, profile, 10)
         for i, tile in enumerate(make_icon_tiles()):
-            pos = FONT_BASE + pixel_offset + (glyph_base + i) * 16
+            pos = profile.font_base + profile.pixel_offset + (glyph_base + i) * 16
             data[pos:pos + 16] = tile
         first_cp = 0x3040 + glyph_base - 0x100
         for state in range(5):
             glyphs = (chr(first_cp + state * 2) + chr(first_cp + state * 2 + 1)).encode("utf-8") + b"\0"
-            pos = FMT_OFF + 0x20 + state * 8
+            pos = profile.fmt_off + 0x20 + state * 8
             data[pos:pos + len(glyphs)] = glyphs
 
-    if FREE_START > CODE_OFF or FREE_END < FMT_OFF + 0x48:
-        raise ValueError("ROM gap bounds are inconsistent.")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     temporary = output_path.with_name(output_path.name + ".tmp")
     temporary.write_bytes(data)
@@ -376,6 +438,8 @@ def build_rom(input_path: Path, output_path: Path, show_voltage: bool,
 class PatcherApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
+        self.lang = tk.StringVar(value="한국어")
+        self.profile: RomProfile | None = None
         root.title("Neon Planets Battery Overlay Patcher")
         root.geometry("660x620")
         root.minsize(620, 560)
@@ -387,36 +451,42 @@ class PatcherApp:
         self.color_var = tk.StringVar(value="Auto (battery level)")
         self.x_var = tk.IntVar(value=2)
         self.y_var = tk.IntVar(value=2)
-        self.status_var = tk.StringVar(value="원본 ROM을 선택하면 출력 파일 이름을 자동으로 제안합니다.")
+        self.status_var = tk.StringVar(value=LANG["ko"]["status"])
         self._build_ui()
         self._refresh_preview()
 
     def _build_ui(self) -> None:
         main = ttk.Frame(self.root, padding=14)
         main.pack(fill="both", expand=True)
-        ttk.Label(main, text="Neon Planets 배터리 표시 패처", font=("Segoe UI", 16, "bold")).pack(anchor="w")
-        ttk.Label(main, text="ROM을 열고 표시 항목을 고른 뒤 새 BIN 파일로 저장하세요.").pack(anchor="w", pady=(2, 12))
+        header = ttk.Frame(main); header.pack(fill="x")
+        self.title_lbl = ttk.Label(header, text="", font=("Segoe UI", 16, "bold")); self.title_lbl.pack(side="left", anchor="w")
+        self.lang_box = ttk.Combobox(header, textvariable=self.lang, values=tuple(LANGUAGES), state="readonly", width=19); self.lang_box.pack(side="right")
+        self.lang_box.bind("<<ComboboxSelected>>", lambda _e: self._localize())
+        self.subtitle_lbl = ttk.Label(main, text=""); self.subtitle_lbl.pack(anchor="w", pady=(2, 12))
 
-        files = ttk.LabelFrame(main, text="ROM 파일", padding=10)
+        self.files = ttk.LabelFrame(main, text="", padding=10)
+        files = self.files
         files.pack(fill="x")
-        ttk.Label(files, text="입력 ROM").grid(row=0, column=0, sticky="w")
+        self.input_lbl = ttk.Label(files, text=""); self.input_lbl.grid(row=0, column=0, sticky="w")
         ttk.Entry(files, textvariable=self.rom_var).grid(row=0, column=1, sticky="ew", padx=8)
-        ttk.Button(files, text="찾기…", command=self._browse_rom).grid(row=0, column=2)
-        ttk.Label(files, text="출력 ROM").grid(row=1, column=0, sticky="w", pady=(8, 0))
+        self.browse_btn = ttk.Button(files, text="", command=self._browse_rom); self.browse_btn.grid(row=0, column=2)
+        self.output_lbl = ttk.Label(files, text=""); self.output_lbl.grid(row=1, column=0, sticky="w", pady=(8, 0))
         ttk.Entry(files, textvariable=self.output_var).grid(row=1, column=1, sticky="ew", padx=8, pady=(8, 0))
-        ttk.Button(files, text="저장 위치…", command=self._browse_output).grid(row=1, column=2, pady=(8, 0))
+        self.save_btn = ttk.Button(files, text="", command=self._browse_output); self.save_btn.grid(row=1, column=2, pady=(8, 0))
         files.columnconfigure(1, weight=1)
 
-        options = ttk.LabelFrame(main, text="표시할 항목", padding=10)
+        self.options = ttk.LabelFrame(main, text="", padding=10)
+        options = self.options
         options.pack(fill="x", pady=(12, 0))
-        for label, var in (("전압 (V)", self.v_var), ("배터리 퍼센트 (%)", self.pct_var), ("배터리 아이콘", self.icon_var)):
-            ttk.Checkbutton(options, text=label, variable=var, command=self._refresh_preview).pack(side="left", padx=(0, 16))
+        self.checks = [ttk.Checkbutton(options, text="", variable=v, command=self._refresh_preview) for v in (self.v_var,self.pct_var,self.icon_var)]
+        for check in self.checks: check.pack(side="left", padx=(0, 16))
 
-        settings = ttk.LabelFrame(main, text="모양과 위치", padding=10)
+        self.settings = ttk.LabelFrame(main, text="", padding=10)
+        settings = self.settings
         settings.pack(fill="x", pady=(12, 0))
-        ttk.Label(settings, text="색상").grid(row=0, column=0, sticky="w")
-        colors = ["Auto (battery level)", *PALETTES.keys()]
-        ttk.Combobox(settings, textvariable=self.color_var, values=colors, state="readonly", width=24).grid(row=0, column=1, sticky="w", padx=8)
+        self.color_lbl = ttk.Label(settings, text=""); self.color_lbl.grid(row=0, column=0, sticky="w")
+        self.colors_box = ttk.Combobox(settings, textvariable=self.color_var, values=[], state="readonly", width=24)
+        self.colors_box.grid(row=0, column=1, sticky="w", padx=8)
         ttk.Label(settings, text="X").grid(row=0, column=2, padx=(18, 4))
         ttk.Spinbox(settings, from_=0, to=112, textvariable=self.x_var, width=5, command=self._refresh_preview).grid(row=0, column=3)
         ttk.Label(settings, text="Y").grid(row=0, column=4, padx=(12, 4))
@@ -425,14 +495,32 @@ class PatcherApp:
         for v in (self.v_var, self.pct_var, self.icon_var, self.x_var, self.y_var):
             v.trace_add("write", lambda *_: self._refresh_preview())
 
-        preview = ttk.LabelFrame(main, text="미리 보기 (샘플 잔량 61%)", padding=10)
+        self.preview = ttk.LabelFrame(main, text="", padding=10)
+        preview = self.preview
         preview.pack(fill="x", pady=(12, 0))
         self.canvas = tk.Canvas(preview, width=600, height=125, bg="#22252b", highlightthickness=0)
         self.canvas.pack(fill="x")
 
-        ttk.Label(main, text="호환: 16 MiB Neon Planets ROM (글꼴과 패치 공간이 확인되는 버전).\n아이콘은 ROM의 빈 8×8 글리프 타일을 이용해 추가합니다.", foreground="#555").pack(anchor="w", pady=(10, 0))
-        ttk.Button(main, text="배터리 표시 BIN 만들기", command=self._patch).pack(anchor="e", pady=(12, 0))
+        self.compat_lbl = ttk.Label(main, text="", foreground="#555", wraplength=620); self.compat_lbl.pack(anchor="w", pady=(10, 0))
+        buttons = ttk.Frame(main); buttons.pack(fill="x", pady=(12, 0))
+        self.advanced_btn = ttk.Button(buttons, text="", command=self._advanced); self.advanced_btn.pack(side="left")
+        self.make_btn = ttk.Button(buttons, text="", command=self._patch); self.make_btn.pack(side="right")
         ttk.Label(main, textvariable=self.status_var, wraplength=620, foreground="#333").pack(anchor="w", pady=(8, 0))
+        self._localize()
+
+    def _localize(self) -> None:
+        locale = LANGUAGES.get(self.lang.get(), "en")
+        t = LANG["ko" if locale == "ko" else "en"]
+        self.root.title(t["title"]); self.title_lbl.configure(text=t["title"]); self.subtitle_lbl.configure(text=t["subtitle"])
+        self.files.configure(text=t["files"]); self.input_lbl.configure(text=t["input"]); self.output_lbl.configure(text=t["output"])
+        self.browse_btn.configure(text=t["browse"]); self.save_btn.configure(text=t["save"])
+        self.options.configure(text=t["items"])
+        for check,key in zip(self.checks,("voltage","percent","icon")): check.configure(text=t[key])
+        self.settings.configure(text=t["shape"]); self.color_lbl.configure(text=t["color"])
+        vals=[t["auto"],*PALETTES.keys()]; self.colors_box.configure(values=vals)
+        if self.color_var.get() in ("Auto (battery level)","자동 (배터리 잔량)",""): self.color_var.set(t["auto"])
+        self.preview.configure(text=t["preview"]); self.compat_lbl.configure(text=t["compat"])
+        self.advanced_btn.configure(text=t["advanced"]); self.make_btn.configure(text=t["make"])
 
     def _browse_rom(self) -> None:
         path = filedialog.askopenfilename(title="원본 ROM 선택", filetypes=[("BIN ROM", "*.bin"), ("All files", "*.*")])
@@ -441,14 +529,72 @@ class PatcherApp:
         self.rom_var.set(path)
         p = Path(path)
         self.output_var.set(str(p.with_name(p.stem + "_battery.bin")))
+        try:
+            self.profile = detect_profile(bytearray(p.read_bytes()))
+            self.status_var.set(f"{self.profile.name} · hook 0x{self.profile.reset_off:X} · font 0x{self.profile.font_base:X}")
+        except Exception as exc:
+            self.profile = None
+            self.status_var.set(str(exc))
 
     def _browse_output(self) -> None:
         path = filedialog.asksaveasfilename(title="수정 ROM 저장", defaultextension=".bin", filetypes=[("BIN ROM", "*.bin")])
         if path:
             self.output_var.set(path)
 
+    def _advanced(self) -> None:
+        locale = LANGUAGES.get(self.lang.get(), "en")
+        t = LANG["ko" if locale == "ko" else "en"]
+        win = tk.Toplevel(self.root); win.title(t["window"]); win.geometry("720x570")
+        frame = ttk.Frame(win, padding=12); frame.pack(fill="both", expand=True)
+        ttk.Label(frame, text=t["info"], font=("Segoe UI", 12, "bold")).pack(anchor="w")
+        rom_text = self.rom_var.get().strip(); info = ""
+        if rom_text and Path(rom_text).is_file():
+            raw = Path(rom_text).read_bytes()
+            try:
+                pr = detect_profile(bytearray(raw))
+                info = f"{pr.name}\nSize: {len(raw):,} bytes\nSHA-256: {hashlib.sha256(raw).hexdigest()}\nHook: 0x{pr.reset_off:X} · renderer: 0x{pr.render_xip:X}\nFont: 0x{pr.font_base:X} · patch space: 0x{pr.code_off:X}"
+            except Exception as exc: info = str(exc)
+        else: info = t["select"]
+        info_box = tk.Text(frame, height=6, wrap="word"); info_box.pack(fill="x", pady=(4,10)); info_box.insert("1.0", info); info_box.configure(state="disabled")
+        readbox = ttk.LabelFrame(frame, text=t["read"], padding=8); readbox.pack(fill="both", expand=True)
+        top = ttk.Frame(readbox); top.pack(fill="x")
+        off_var, len_var = tk.StringVar(value="0"), tk.StringVar(value="100")
+        ttk.Label(top, text=t["offset"]).pack(side="left"); ttk.Entry(top, textvariable=off_var, width=14).pack(side="left", padx=(4,12))
+        ttk.Label(top, text=t["length"]).pack(side="left"); ttk.Entry(top, textvariable=len_var, width=10).pack(side="left", padx=4)
+        out = tk.Text(readbox, height=9, wrap="none"); out.pack(fill="both", expand=True, pady=6)
+        def read_range():
+            try:
+                src=Path(self.rom_var.get().strip()).read_bytes(); off=int(off_var.get().strip(),16); length=int(len_var.get().strip(),16)
+                if off<0 or length<1 or length>0x10000 or off+length>len(src): raise ValueError("Range is outside the ROM or exceeds 64 KiB.")
+                chunk=src[off:off+length]
+                rows=[]
+                for i in range(0,len(chunk),16):
+                    line=chunk[i:i+16]; asc=''.join(chr(b) if 32<=b<127 else '.' for b in line)
+                    rows.append(f"{off+i:08X}  {' '.join(f'{b:02X}' for b in line):47}  {asc}")
+                out.delete("1.0","end"); out.insert("1.0","\n".join(rows))
+            except Exception as exc: messagebox.showerror("Read failed",str(exc),parent=win)
+        ttk.Button(top, text=t["readbtn"], command=read_range).pack(side="right")
+        writebox=ttk.LabelFrame(frame,text=t["write"],padding=8); writebox.pack(fill="x",pady=(10,0))
+        ttk.Label(writebox,text=t["bytes"]).pack(anchor="w")
+        bytes_var=tk.StringVar(); ttk.Entry(writebox,textvariable=bytes_var).pack(fill="x",pady=4)
+        dest_var=tk.StringVar(value=self.output_var.get())
+        ttk.Label(writebox,text=t["dest"]).pack(anchor="w"); ttk.Entry(writebox,textvariable=dest_var).pack(fill="x",pady=4)
+        ttk.Label(writebox,text=t["preserve"],foreground="#555").pack(anchor="w")
+        def partial_write():
+            try:
+                src_path=Path(self.rom_var.get().strip()); dst=Path(dest_var.get().strip()); off=int(off_var.get().strip(),16)
+                payload=bytes.fromhex(bytes_var.get())
+                if not payload or len(payload)>0x10000: raise ValueError("Enter between 1 byte and 64 KiB of hex data.")
+                src=bytearray(src_path.read_bytes())
+                if off<0 or off+len(payload)>len(src): raise ValueError("Write range is outside the ROM.")
+                if dst.resolve()==src_path.resolve(): raise ValueError("Choose a new output file so the source ROM is preserved.")
+                src[off:off+len(payload)]=payload; dst.parent.mkdir(parents=True,exist_ok=True); dst.write_bytes(src)
+                messagebox.showinfo("Done",f"Wrote {len(payload)} bytes at 0x{off:X} to a new file.\n{dst}",parent=win)
+            except Exception as exc: messagebox.showerror("Write failed",str(exc),parent=win)
+        ttk.Button(writebox,text=t["writebtn"],command=partial_write).pack(anchor="e",pady=(4,0))
+
     def _preview_color(self) -> str:
-        if self.color_var.get() == "Auto (battery level)":
+        if self.color_var.get() in ("Auto (battery level)", "자동 (배터리 잔량)"):
             return "#27c180"
         return PALETTES[self.color_var.get()][1]
 
@@ -474,8 +620,10 @@ class PatcherApp:
         if parts:
             c.create_text(px, py + 14, anchor="w", text=" ".join(parts), fill=color, font=("Segoe UI", 12, "bold"))
         if not parts and not self.icon_var.get():
-            c.create_text(15, 30, anchor="nw", text="표시 항목을 하나 이상 선택하세요.", fill="#dddddd", font=("Segoe UI", 10))
-        c.create_text(20, 92, anchor="w", text=f"위치: X={self.x_var.get()}  Y={self.y_var.get()}    색상 미리보기", fill="#c7c9ce", font=("Segoe UI", 9))
+            loc = LANGUAGES.get(self.lang.get(), "en"); t = LANG["ko" if loc == "ko" else "en"]
+            c.create_text(15, 30, anchor="nw", text=t["need"], fill="#dddddd", font=("Segoe UI", 10))
+        loc = LANGUAGES.get(self.lang.get(), "en"); t = LANG["ko" if loc == "ko" else "en"]
+        c.create_text(20, 92, anchor="w", text=f"{t['position']}: X={self.x_var.get()}  Y={self.y_var.get()}    {t['preview_color']}", fill="#c7c9ce", font=("Segoe UI", 9))
 
     def _patch(self) -> None:
         rom = Path(self.rom_var.get().strip())
@@ -492,7 +640,8 @@ class PatcherApp:
         try:
             length, digest = build_rom(
                 rom, Path(out_text), self.v_var.get(), self.pct_var.get(), self.icon_var.get(),
-                self.color_var.get(), int(self.x_var.get()), int(self.y_var.get()),
+                "Auto (battery level)" if self.color_var.get() in ("자동 (배터리 잔량)", "Auto (battery level)") else self.color_var.get(),
+                int(self.x_var.get()), int(self.y_var.get()),
             )
         except Exception as exc:
             messagebox.showerror("ROM을 만들지 못했습니다", str(exc))
