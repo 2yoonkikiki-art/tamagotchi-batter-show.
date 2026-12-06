@@ -1,21 +1,15 @@
-# NEW TAMAGOTCHI PARDISE
+# NEW TAMAGOTCHI PARDISE · Battery Patcher
 
-**NEW TAMAGOTCHI PARDISE** is a browser-based Tamagotchi Paradise ROM lab, built from the open-source [ParaLab](https://github.com/x43x61x69/ParaLab) project. Its workspace, sprite/reference tools, ROM editors, Lab Items, save tools, translation utility, device console, menu and firmware tools are included. ROMs and saves stay in the browser unless the user explicitly chooses a device connection feature.
+배터리 표시 패처만 제공하는 공개 웹사이트입니다. 웹페이지에서 Windows 패처 ZIP을 내려받을 수 있습니다.
 
-The hosted site is built from `ParaLab/` and deployed with GitHub Pages on pushes to `main` (Pages must use GitHub Actions in repository settings).
+- [배터리 패처 사이트](https://2yoonkikiki-art.github.io/tamagotchi-batter-show./)
+- [Windows 패처 ZIP](site/downloads/BatteryOverlayPatcher.zip)
+- [패처 설명서](BatteryOverlayPatcher/README_KO.md)
 
-## Quick ROM range editor
+패처는 호환되는 16 MiB Paradise/Neon Planets ROM에서 배터리 아이콘, 전압, 퍼센트, 색상과 위치를 설정하고 새 BIN 파일을 만듭니다. ROM 파일은 다운로드한 Windows 앱 안에서 처리되며 입력 ROM을 덮어쓰지 않습니다. 알 수 없는 ROM 구조는 안전을 위해 거부합니다.
 
-The ParaLab page includes **ROM Range Editor**. It reads a selected byte range as hexadecimal, applies edits in browser memory, and downloads a separate full ROM copy. It does not upload or overwrite the source file; each read/write operation is capped at 64 KiB.
+## 실행
 
-## ROM language limits
+ZIP 압축을 풀고 Python 3를 설치한 다음 패처 폴더에서 `py -3 -m pip install -r requirements.txt`를 실행하고 `run_battery_patcher.bat`를 여세요.
 
-The current Paradise/My Lab language archive has nine fixed language slots. ParaLab's built-in ROM conversion handles supported Chinese-to-Traditional-Chinese variants and glyph sets. The requested 80-language list cannot be enabled by adding a menu option: each added language needs translated text, glyph data, archive changes, and game/firmware runtime support. This site reports that limit and does not claim that an unsupported ROM was translated.
-
-## License and attribution
-
-ParaLab source and included assets are retained in `ParaLab/` with its GPL-3.0-or-later license and upstream attribution. Original ParaLab contributors and third-party notices are preserved. Local additions in this repository extend the website with the ROM range editor.
-
-## Battery overlay patcher
-
-A separate Windows desktop utility remains in [`BatteryOverlayPatcher/`](BatteryOverlayPatcher/README_KO.md). It creates a battery overlay for recognized Paradise ROM layouts. The browser range editor complements it; it does not run the Python patcher in the browser.
+ParaLab 브라우저 기능은 이 사이트에 배포하지 않습니다. 이 저장소의 사이트 화면은 배터리 패처 전용입니다.
