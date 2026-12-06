@@ -1,0 +1,181 @@
+#ifndef LEGACY_CODEC
+#define LEGACY_CODEC 0
+#endif
+#if LEGACY_CODEC
+#define ARCHIVE_LIMIT 0x60d49000
+#define CACHE_FIRST 0x60dee000
+#define XOR_KEY 0x5c58
+#else
+#define ARCHIVE_LIMIT 0x60d29000
+#define CACHE_FIRST 0x60dce000
+#define XOR_KEY 0x5d18
+#endif
+
+.syntax unified
+.cpu cortex-m3
+.thumb
+
+/* Byte-RLE loader. Consider tagged blocks from the archive, imported rain
+ * tiles, or a flash region holding a native Tama record. Land and Jade have one native stack word, so allocate
+ * two words temporarily and restore SP before resuming the stock decoder. */
+.section .text.hooks, "ax", %progbits
+.thumb_func
+.global lz4_enter
+lz4_enter:
+#if LEGACY_CODEC
+    push {r4-r7, lr}
+    sub sp, #12
+#else
+    push.w {r4-r8, lr}
+    sub sp, #8
+#endif
+    mov.w r12, #0
+    str.w r12, [sp, #4]
+    movw r12, #0x1000
+    movt r12, #0x6011
+    cmp r1, r12
+    blo 1f
+    movw r12, #(ARCHIVE_LIMIT & 0xffff)
+    movt r12, #(ARCHIVE_LIMIT >> 16)
+    cmp r1, r12
+    bhs tama_record_source
+source_length:
+    sub.w r12, r12, r1
+    cmp r2, r12
+    bhi 1f
+    str r2, [sp, #4]
+1:  b.w legacy_enter
+
+#if LEGACY_CODEC
+.org 0x38
+    .word LEGACY_CODEC
+#endif
+.org 0x3C
+    .ascii "PLZ2"
+.org 0x40
+.thumb_func
+.global lz4_dispatch
+lz4_dispatch:
+    ldr r2, [sp, #4]
+#if LEGACY_CODEC
+    add sp, #8
+#else
+    add.w r1, r1, r2, lsr #30
+    bic.w r2, r2, #0xc0000000
+#endif
+    cbz r2, 2f
+    push {r1, lr}
+#if LEGACY_CODEC
+    mov r1, r5
+#endif
+    mov r0, r4
+    movw r3, #XOR_KEY
+    movt r3, #0x1800
+    ldrb r3, [r3]
+    bl try_lz4
+    pop.w {r1, lr}
+    cbz r0, 2f
+    b.w legacy_return
+2:
+#if LEGACY_CODEC
+    movw r1, #XOR_KEY
+#else
+    movw r2, #XOR_KEY
+#endif
+    b.w legacy_dispatch
+
+/* Native snapshots keep the sprite codec of the source eye sheet. The
+ * resident bank below the edition ID already lies in the archive range. */
+tama_record_source:
+    movw r12, #(CACHE_FIRST & 0xffff)
+    movt r12, #(CACHE_FIRST >> 16)
+    cmp r1, r12
+    blo 1b
+    movw r12, #0xe000
+    movt r12, #0x60e4
+    cmp r1, r12
+    blo source_length
+#if !LEGACY_CODEC
+    movw r12, #0
+    movt r12, #0x60f0
+    cmp r1, r12
+    blo 1b
+    ldr r12, [r12]
+    push {r0}
+    movw r0, #0x4953            /* six-field rain tile table */
+    movt r0, #0x4258
+    cmp r12, r0
+    pop {r0}
+    bne resident_record_source
+    movw r12, #0
+    movt r12, #0x60ff
+    cmp r1, r12
+    bhs resident_record_source
+    sub.w r12, r12, r1
+    cmp r2, r12
+    bhi 1b
+    /* The native flash DMA requires aligned sources. Preserve the leading
+     * offset in the saved length and skip those bytes after the read. */
+    push {r3}
+    and r3, r1, #3
+    orr.w r12, r2, r3, lsl #30
+    str.w r12, [sp, #8]
+    bic.w r1, r1, #3
+    adds r2, r2, r3
+    pop {r3}
+    b 1b
+resident_record_source:
+    movw r12, #0x8000
+    movt r12, #0x60fb
+    cmp r1, r12
+    blo 1b
+    movw r12, #0
+    movt r12, #0x60ff
+    cmp r1, r12
+    blo source_length
+#endif
+    b 1b
+
+.section .text.playdate, "ax", %progbits
+.thumb_func
+.global playdate_entry
+playdate_entry:
+    b.w playdate_send
+    .ascii "PLPD"
+
+/* Replay the unmodified native callback prologue after the entry hook. */
+.thumb_func
+.global native_play_callback
+native_play_callback:
+    push {r7, lr}
+    sub sp, #40
+    b.w playdate_resume
+
+#if !LEGACY_CODEC
+/* Tropical and Glacier minigame callbacks. The installer branches each native
+ * entry here. PLMG follows the two entries. */
+.section .text.minigame, "ax", %progbits
+.thumb_func
+.global minigame_a_entry
+minigame_a_entry:
+    b.w minigame_send_a
+.thumb_func
+.global minigame_b_entry
+minigame_b_entry:
+    b.w minigame_send_b
+    .ascii "PLMG"
+
+/* Replay each native prologue, then continue after the replaced instructions. */
+.thumb_func
+.global native_minigame_a
+native_minigame_a:
+    push {r7, lr}
+    sub sp, #24
+    b.w minigame_a_resume
+.thumb_func
+.global native_minigame_b
+native_minigame_b:
+    push {r7, lr}
+    sub sp, #24
+    b.w minigame_b_resume
+#endif

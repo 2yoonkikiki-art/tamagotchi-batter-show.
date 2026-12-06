@@ -1,0 +1,47 @@
+{
+  "version": "0.1.18",
+  "board": "h717",
+  "chip": "ESP32-S3R8",
+  "flash_bytes": 16777216,
+  "factory_image": "paralink-h717-0.1.18-factory.bin",
+  "image_bytes": 16777216,
+  "sha256": "903ee0a36586e8aa15469f0cd919f6af029328a41f22d14b706575eaf3f0807e",
+  "components": [
+    {
+      "name": "bootloader.bin",
+      "offset": "0x0",
+      "bytes": 15104,
+      "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+    },
+    {
+      "name": "partitions.bin",
+      "offset": "0x8000",
+      "bytes": 3072,
+      "sha256": "bf4f92025220c7e2dae5f21ae73a1383ff0a5fbf2d7ce8a4f0c3a799486cd017"
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": "0xe000",
+      "bytes": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "name": "firmware.bin",
+      "offset": "0x20000",
+      "bytes": 1548048,
+      "sha256": "cce310bbb40de5898958ec00d5c4effa0588162a45b8d96726c0f1db6e130711"
+    },
+    {
+      "name": "assets.bin",
+      "offset": "0x320000",
+      "bytes": 3274856,
+      "sha256": "d4ab3c36865b5652dd46c430add71ee32615d36d0e84c0f2ea42d16089906c66"
+    },
+    {
+      "name": "userdata.bin",
+      "offset": "0x7a0000",
+      "bytes": 8781824,
+      "sha256": "188f9b833855cb55debf037b8013e78a62632a066a5decc854538e8312efcff3"
+    }
+  ]
+}

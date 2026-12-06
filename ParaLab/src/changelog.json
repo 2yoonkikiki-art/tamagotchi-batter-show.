@@ -1,0 +1,2181 @@
+{
+  "releases": [
+    {
+      "version": "0.3.33",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed mismatched portraits in the six-field breeding menu and restored the original Land, Water, and Sky characters in Cleaning Dust.",
+            "zh-Hant": "修正六區繁殖選單的角色圖像錯位，並恢復 Cleaning Dust 的 Land、Water 和 Sky 原版角色。",
+            "zh-Hans": "修正六区繁殖菜单的角色图像错位，并恢复 Cleaning Dust 的 Land、Water 和 Sky 原版角色。",
+            "ja": "6エリアの結婚相手選択画面でキャラクターの表示ずれを修正し、Cleaning Dust に Land、Water、Sky のオリジナルキャラクターを復元しました。",
+            "ko": "6개 지역 번식 메뉴에서 캐릭터 초상이 어긋나는 문제를 수정했고, Cleaning Dust에 Land, Water, Sky의 원본 캐릭터를 복원했습니다.",
+            "de": "Falsche Porträts im Zuchtmenü für sechs Gebiete korrigiert und die Originalfiguren aus Land, Water und Sky in Cleaning Dust wiederhergestellt.",
+            "es": "Se corrigieron los retratos del menú de cría de seis zonas y se restauraron los personajes originales de Land, Water y Sky en Cleaning Dust.",
+            "fr": "Correction des portraits du menu de reproduction à six zones et restauration des personnages d’origine de Land, Water et Sky dans Cleaning Dust.",
+            "it": "Corretti i ritratti nel menu di riproduzione a sei aree e ripristinati i personaggi originali di Land, Water e Sky in Cleaning Dust.",
+            "pt": "Corrigidos os retratos no menu de reprodução de seis áreas e restaurados os personagens originais de Land, Water e Sky em Cleaning Dust."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.32",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed partner portraits in Tropical, Glacier, and Forest in six-field ROMs.",
+            "zh-Hant": "修正六區 ROM 中 Tropical、Glacier 和 Forest 的繁殖配對角色顯示。",
+            "zh-Hans": "修正六区 ROM 中 Tropical、Glacier 和 Forest 的繁殖配对角色显示。",
+            "ja": "6エリアROMで Tropical、Glacier、Forest の結婚相手の表示を修正しました。",
+            "ko": "6개 지역 ROM에서 Tropical, Glacier, Forest의 번식 상대 표시를 수정했습니다.",
+            "de": "Die Anzeige der Zuchtpartner in Tropical, Glacier und Forest wurde für ROMs mit sechs Gebieten korrigiert.",
+            "es": "Se corrigió la visualización de las parejas de cría de Tropical, Glacier y Forest en las ROM de seis zonas.",
+            "fr": "Correction de l’affichage des partenaires de reproduction de Tropical, Glacier et Forest dans les ROM à six zones.",
+            "it": "Corretta la visualizzazione dei partner di riproduzione di Tropical, Glacier e Forest nelle ROM a sei aree.",
+            "pt": "Corrigida a exibição dos parceiros de reprodução de Tropical, Glacier e Forest nas ROMs de seis áreas."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Field selection previews now show the residents of the highlighted field.",
+            "zh-Hant": "原野選擇畫面現在會預覽所選原野的居民。",
+            "zh-Hans": "原野选择界面现在会预览所选原野的居民。",
+            "ja": "フィールド選択画面で、選択中のフィールドの住民がプレビューに表示されます。",
+            "ko": "지역 선택 화면의 미리 보기에 선택한 지역의 주민이 표시됩니다.",
+            "de": "Die Vorschau bei der Gebietsauswahl zeigt jetzt die Bewohner des ausgewählten Gebiets.",
+            "es": "La vista previa al elegir una zona muestra ahora a los residentes de la zona seleccionada.",
+            "fr": "L’aperçu de la sélection d’une zone affiche désormais les habitants de la zone choisie.",
+            "it": "L’anteprima della selezione di un’area mostra ora gli abitanti dell’area selezionata.",
+            "pt": "A prévia da seleção de área agora mostra os moradores da área selecionada."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Cleaning Dust now uses the original Land, Water, and Sky artwork. When updating an existing six-field ROM, select a Land, Water, or Sky source ROM again before exporting.",
+            "zh-Hant": "Cleaning Dust 現在使用 Land、Water 和 Sky 原版圖像。更新既有六區 ROM 時，請重新選取 Land、Water 或 Sky 來源 ROM 再匯出。",
+            "zh-Hans": "Cleaning Dust 现在使用 Land、Water 和 Sky 原版图像。更新现有六区 ROM 时，请重新选择 Land、Water 或 Sky 来源 ROM 再导出。",
+            "ja": "Cleaning Dust に Land、Water、Sky のオリジナル画像を使用します。既存の6エリアROMを更新する場合は、Land、Water、Sky のいずれかの元ROMを再選択してから書き出してください。",
+            "ko": "Cleaning Dust에 Land, Water, Sky의 원본 그래픽이 표시됩니다. 기존 6개 지역 ROM을 업데이트할 때는 Land, Water, Sky 중 하나의 원본 ROM을 다시 선택한 후 내보내세요.",
+            "de": "Cleaning Dust verwendet jetzt die Originalgrafiken von Land, Water und Sky. Wähle beim Aktualisieren eines vorhandenen ROMs mit sechs Gebieten vor dem Export erneut ein Quell-ROM von Land, Water oder Sky aus.",
+            "es": "Cleaning Dust usa ahora los gráficos originales de Land, Water y Sky. Al actualizar una ROM de seis zonas, vuelve a seleccionar una ROM de origen de Land, Water o Sky antes de exportar.",
+            "fr": "Cleaning Dust utilise désormais les graphismes d’origine de Land, Water et Sky. Pour mettre à jour une ROM à six zones, sélectionnez de nouveau une ROM source de Land, Water ou Sky avant l’export.",
+            "it": "Cleaning Dust ora usa la grafica originale di Land, Water e Sky. Per aggiornare una ROM a sei aree, seleziona di nuovo una ROM sorgente di Land, Water o Sky prima di esportare.",
+            "pt": "Cleaning Dust agora usa os gráficos originais de Land, Water e Sky. Ao atualizar uma ROM de seis áreas, selecione novamente uma ROM de origem de Land, Water ou Sky antes de exportar."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.31",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Added a targeted UART Flash Tool update for recognized legacy My Lab on Paradise ROMs running v2.2.4.",
+            "zh-Hant": "可透過 UART 為已辨識的舊版 My Lab on Paradise ROM 單獨更新 Flash Tool v2.2.4。",
+            "zh-Hans": "可通过 UART 为已识别的旧版 My Lab on Paradise ROM 单独更新 Flash Tool v2.2.4。",
+            "ja": "認識済みの旧 My Lab on Paradise ROM で、Flash Tool v2.2.4 を UART 経由で個別に更新できます。",
+            "ko": "식별된 이전 My Lab on Paradise ROM에서 Flash Tool v2.2.4만 UART로 업데이트할 수 있습니다.",
+            "de": "Erkannte ältere My-Lab-on-Paradise-ROMs mit Flash Tool v2.2.4 lassen sich gezielt über UART aktualisieren.",
+            "es": "Se añadió una actualización por UART de Flash Tool v2.2.4 para las ROM antiguas reconocidas de My Lab en Paradise.",
+            "fr": "Ajout de la mise à jour ciblée de Flash Tool v2.2.4 via UART pour les anciennes ROM reconnues de My Lab sur Paradise.",
+            "it": "Aggiunto un aggiornamento mirato via UART per Flash Tool v2.2.4 nelle ROM precedenti riconosciute di My Lab su Paradise.",
+            "pt": "Adicionada a atualização por UART do Flash Tool v2.2.4 para ROMs antigas reconhecidas do My Lab no Paradise."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.30",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Six-field ROMs now use the active field for breeding partners and correctly load rainy and cloudy Land, Water, and Sky maps.",
+            "zh-Hant": "六區 ROM 現在依目前原野選擇繁殖配對角色，並能正確載入 Land、Water、Sky 的雨天及陰天地圖。",
+            "zh-Hans": "六区 ROM 现在依当前原野选择繁殖配对角色，并能正确载入 Land、Water、Sky 的雨天及阴天地图。",
+            "ja": "6エリアROMで現在のフィールドに合った結婚相手が選ばれ、陸・水・空の雨天と曇天のマップが正しく表示されます。",
+            "ko": "6개 지역 ROM에서 현재 지역에 맞는 번식 상대를 고르고 Land, Water, Sky의 비와 흐린 날씨 지도를 제대로 표시합니다.",
+            "de": "ROMs mit sechs Gebieten wählen Zuchtpartner für das aktive Gebiet und zeigen die Karten für Regen und Wolken in Land, Wasser und Himmel korrekt an.",
+            "es": "Las ROM de seis zonas eligen las parejas de cría de la zona activa y cargan correctamente los mapas lluviosos y nublados de Land, Water y Sky.",
+            "fr": "Les ROM à six zones choisissent les partenaires de reproduction de la zone active et chargent correctement les cartes de pluie et de temps couvert de Land, Water et Sky.",
+            "it": "Le ROM a sei aree scelgono i partner di riproduzione dell’area attiva e caricano correttamente le mappe di Land, Water e Sky con pioggia e nuvole.",
+            "pt": "As ROMs de seis áreas escolhem os parceiros de reprodução da área ativa e carregam corretamente os mapas de chuva e nuvens de Land, Water e Sky."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Older My Lab on Paradise installations show migration instructions when Flash Tool cannot be safely updated over UART.",
+            "zh-Hant": "舊版 My Lab on Paradise 無法安全透過 UART 更新 Flash Tool 時，會顯示移轉方式。",
+            "zh-Hans": "旧版 My Lab on Paradise 无法安全通过 UART 更新 Flash Tool 时，会显示迁移方式。",
+            "ja": "旧版の My Lab on Paradise で Flash Tool を UART 経由で安全に更新できない場合、移行方法を表示します。",
+            "ko": "이전 My Lab on Paradise에서 UART로 Flash Tool을 안전하게 업데이트할 수 없을 때 이전 방법을 안내합니다.",
+            "de": "Ältere My-Lab-on-Paradise-Installationen zeigen Hinweise zur Migration, wenn das Flash Tool nicht sicher über UART aktualisiert werden kann.",
+            "es": "Las instalaciones antiguas de My Lab en Paradise muestran cómo migrar cuando Flash Tool no se puede actualizar de forma segura por UART.",
+            "fr": "Les anciennes installations de My Lab sur Paradise indiquent comment migrer lorsque Flash Tool ne peut pas être mis à jour en toute sécurité via UART.",
+            "it": "Le installazioni precedenti di My Lab su Paradise mostrano le istruzioni di migrazione quando Flash Tool non può essere aggiornato in sicurezza tramite UART.",
+            "pt": "As instalações antigas do My Lab no Paradise mostram instruções de migração quando não é possível atualizar o Flash Tool com segurança via UART."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.29",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Paradise ROM exports now preserve Save Editor appearance changes, and save-only writes check that the device can keep those changes.",
+            "zh-Hant": "Paradise 完整 ROM 匯出會保留存檔編輯器的外觀變更。僅寫入存檔時，會先確認裝置能保留這些變更。",
+            "zh-Hans": "Paradise 完整 ROM 导出会保留存档编辑器的外观更改。仅写入存档时，会先确认设备能保留这些更改。",
+            "ja": "Paradiseの完全なROMを書き出すとセーブエディターの外見変更が保持されます。セーブのみを書き込む際は、デバイスが変更を保持できるか確認します。",
+            "ko": "Paradise 전체 ROM을 내보낼 때 저장 편집기의 외형 변경이 유지되며, 저장 데이터만 쓸 때는 기기가 외형을 유지할 수 있는지 확인합니다.",
+            "de": "Paradise-ROM-Exporte behalten die Änderungen am Aussehen aus dem Spielstand-Editor. Beim Schreiben eines Spielstands wird die Gerätekompatibilität geprüft.",
+            "es": "Las ROM exportadas de Paradise conservan los cambios de apariencia del editor de partidas. Al escribir solo una partida, se comprueba si el dispositivo puede conservarlos.",
+            "fr": "L’export d’une ROM Paradise conserve les modifications d’apparence de l’éditeur de sauvegarde. Lors d’une écriture de sauvegarde seule, la compatibilité de l’appareil est vérifiée.",
+            "it": "Le ROM Paradise esportate mantengono le modifiche all’aspetto dell’editor dei salvataggi. La scrittura del solo salvataggio verifica che il dispositivo le supporti.",
+            "pt": "A exportação da ROM de Paradise mantém as alterações de aparência feitas no editor de salvamentos. Ao gravar apenas o salvamento, o dispositivo é verificado."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.28",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed outdoor toy previews and removal in six-field ROMs.",
+            "zh-Hant": "修正六區 ROM 的戶外玩具預覽與拆除。",
+            "zh-Hans": "修正六区 ROM 的户外玩具预览与拆除。",
+            "de": "Vorschau und Entfernen von Spielgeräten in ROMs mit sechs Gebieten korrigiert.",
+            "es": "Se corrigieron la vista previa y la retirada de juguetes de exterior en ROM de seis zonas.",
+            "fr": "Correction de l’aperçu et du retrait des jouets d’extérieur dans les ROM à six zones.",
+            "it": "Corretta l’anteprima e la rimozione dei giochi all’aperto nelle ROM a sei aree.",
+            "ja": "6エリアROMで屋外遊具のプレビューと撤去の不具合を修正しました。",
+            "ko": "6개 지역 ROM의 야외 장난감 미리 보기와 철거 문제를 수정했습니다.",
+            "pt": "Corrigidas a prévia e a remoção de brinquedos externos em ROMs de seis áreas."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Restored the Land, Water, and Sky breeding partners in six-field ROMs.",
+            "zh-Hant": "恢復六區 ROM 中 Land、Water 和 Sky 的繁殖配對角色。",
+            "zh-Hans": "恢复六区 ROM 中 Land、Water 和 Sky 的繁殖配对角色。",
+            "de": "Die Zuchtpartner von Land, Wasser und Himmel in ROMs mit sechs Gebieten wurden wiederhergestellt.",
+            "es": "Se restauraron las parejas de cría de Land, Water y Sky en ROM de seis zonas.",
+            "fr": "Rétablissement des partenaires de reproduction de Land, Water et Sky dans les ROM à six zones.",
+            "it": "Ripristinati i partner di riproduzione di Land, Water e Sky nelle ROM a sei aree.",
+            "ja": "6エリアROMで陸・水・空の結婚相手を本来の一覧に戻しました。",
+            "ko": "6개 지역 ROM에서 Land, Water, Sky의 번식 상대를 복원했습니다.",
+            "pt": "Restaurados os parceiros de reprodução de Land, Water e Sky em ROMs de seis áreas."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Six-field builds preserve the original colors of the imported Land, Water, and Sky maps.",
+            "zh-Hant": "六區 ROM 現在可保留匯入的 Land、Water 和 Sky 地圖原始色彩。",
+            "zh-Hans": "六区 ROM 现在可保留导入的 Land、Water 和 Sky 地图原始色彩。",
+            "de": "ROMs mit sechs Gebieten behalten die Originalfarben der importierten Land-, Wasser- und Himmelskarten.",
+            "es": "Las ROM de seis zonas conservan los colores originales de los mapas importados de Land, Water y Sky.",
+            "fr": "Les ROM à six zones conservent les couleurs d’origine des cartes importées de Land, Water et Sky.",
+            "it": "Le ROM a sei aree conservano i colori originali delle mappe importate di Land, Water e Sky.",
+            "ja": "6エリアROMで、陸・水・空から取り込んだマップの元の色を保持できるようになりました。",
+            "ko": "6개 지역 ROM에서 가져온 Land, Water, Sky 지도의 원래 색상을 보존합니다.",
+            "pt": "As ROMs de seis áreas preservam as cores originais dos mapas importados de Land, Water e Sky."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.27",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Imported Neon Kids and Young now show inherited eyes in the field.",
+            "zh-Hant": "移植的 Neon Kid 與 Young 現在會在原野畫面顯示遺傳的眼睛。",
+            "zh-Hans": "移植的 Neon Kid 与 Young 现在会在原野画面显示遗传的眼睛。",
+            "de": "Importierte Neon-Kids und -Young zeigen auf dem Feld jetzt ihre vererbten Augen.",
+            "es": "Los Kid y Young importados de Neon ahora muestran sus ojos heredados en el campo.",
+            "fr": "Les personnages importés de Neon aux stades Kid et Young affichent désormais leurs yeux hérités sur le terrain.",
+            "it": "I personaggi Neon importati negli stadi Kid e Young ora mostrano gli occhi ereditati sul campo.",
+            "ja": "移植したネオンの Kid と Young が、フィールドでも受け継いだ目を表示するようになりました。",
+            "ko": "이식된 네온 Kid와 Young이 필드에서도 물려받은 눈을 표시합니다.",
+            "pt": "Personagens Neon importados nos estágios Kid e Young agora exibem os olhos herdados no campo."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.24",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed a black screen when imported Neon youngsters evolve with inherited eyes.",
+            "zh-Hant": "修正移植的 Neon 幼年角色帶有遺傳眼睛時，進化可能黑畫面的問題。",
+            "zh-Hans": "修正移植的 Neon 幼年角色带有遗传眼睛时，进化可能黑屏的问题。",
+            "de": "Ein schwarzer Bildschirm bei der Entwicklung importierter junger Neon-Charaktere mit vererbten Augen wurde behoben.",
+            "es": "Se corrigió la pantalla negra al evolucionar los personajes jóvenes de Neon importados con ojos heredados.",
+            "fr": "Correction d’un écran noir lors de l’évolution des jeunes personnages Neon importés aux yeux hérités.",
+            "it": "Risolto il problema della schermata nera durante l’evoluzione dei giovani personaggi Neon importati con occhi ereditati.",
+            "ja": "目を受け継いだ移植版ネオンの幼年期キャラクターが進化すると、画面が暗転したままになる不具合を修正しました。",
+            "ko": "눈을 물려받은 이식된 네온 성장기 캐릭터가 진화할 때 검은 화면에서 멈추는 문제를 수정했습니다.",
+            "pt": "Corrigida a tela preta durante a evolução de personagens jovens de Neon importados com olhos herdados."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Restored the hyphens in Tama Files numbers for the added regions.",
+            "zh-Hant": "恢復 Tama Files 中新增區域圖鑑編號的連字號。",
+            "zh-Hans": "恢复 Tama Files 中新增区域图鉴编号的连字符。",
+            "de": "Die Bindestriche in den Tama-Files-Nummern der hinzugefügten Gebiete wurden wiederhergestellt.",
+            "es": "Se restauraron los guiones en los números de Tama Files de las regiones añadidas.",
+            "fr": "Rétablissement des traits d’union dans les numéros de Tama Files pour les régions ajoutées.",
+            "it": "Ripristinati i trattini nei numeri di Tama Files delle regioni aggiunte.",
+            "ja": "追加エリアの「たまファイル」の登録番号にハイフンを復元しました。",
+            "ko": "추가 지역의 Tama Files 도감 번호에 하이픈을 복원했습니다.",
+            "pt": "Restaurados os hífens nos números de Tama Files das regiões adicionadas."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.23",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Imported Neon adults display the food cells for their planet after evolution.",
+            "zh-Hant": "移植的 Neon 角色進化為成體後，細胞畫面會顯示所屬星球的食物細胞。",
+            "zh-Hans": "移植的 Neon 角色进化为成体后，细胞画面会显示所属星球的食物细胞。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.22",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "UART firmware writes require a Flash Tool with verified writes and reset protection. Native My Lab also checks for a writable rescue tool. Matching interrupted writes can still resume.",
+            "zh-Hant": "透過 UART 刷寫韌體前，會確認 Flash Tool 支援寫入校驗與重啟保護。原生 My Lab 還會確認可寫入的救援版。與目前裝置相符的中斷寫入仍可繼續。",
+            "zh-Hans": "通过 UART 刷写固件前，会确认 Flash Tool 支持写入校验和重启保护。原生 My Lab 还会确认可写入的恢复版。与当前设备相符的中断写入仍可继续。"
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "UART writes ask for confirmation when the source ROM and target device differ in edition or cannot be confirmed to match.",
+            "zh-Hant": "透過 UART 寫入時，若來源 ROM 與目標裝置的版本不同，或無法確認版本相符，會先要求確認。",
+            "zh-Hans": "通过 UART 写入时，如果来源 ROM 与目标设备的版本不同，或无法确认版本匹配，会先要求确认。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.17",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Imported Neon Kids and Young use their own eyes in the cell view.",
+            "zh-Hant": "移植的 Neon Kid 與 Young 會在細胞畫面顯示各自的眼睛。",
+            "zh-Hans": "移植的 Neon Kid 与 Young 会在细胞画面显示各自的眼睛。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.16",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "UART ROM writes wait for confirmation before reading save blocks that can be preserved unchanged. Flash Tool shows reading progress while those blocks are copied.",
+            "zh-Hant": "透過 UART 寫入 ROM 時，可原樣保留的存檔區塊會等到確認寫入後才讀取。Flash Tool 會在複製這些區塊時顯示讀取進度。",
+            "zh-Hans": "通过 UART 写入 ROM 时，可原样保留的存档区块会等到确认写入后再读取。Flash Tool 会在复制这些区块时显示读取进度。"
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "My Lab can update its rescue Flash Tool after ParaLab verifies the normal tool and the alternate startup path. Rescue updates verify the program before publishing its boot table.",
+            "zh-Hant": "ParaLab 驗證一般版工具及替代啟動路徑後，My Lab 可以更新救援版 Flash Tool。救援更新會先校驗程式，再寫入開機表。",
+            "zh-Hans": "ParaLab 验证普通版工具及备用启动路径后，My Lab 可以更新救援版 Flash Tool。救援更新会先校验程序，再写入启动表。"
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Flash Tool Update uses the launch marker recognized by older My Lab menus so they can reopen the updated tool.",
+            "zh-Hant": "更新 Flash Tool 時會使用舊版 My Lab 選單認得的啟動標記，讓選單能重新開啟更新後的版本。",
+            "zh-Hans": "更新 Flash Tool 时会使用旧版 My Lab 菜单识别的启动标记，让菜单能重新打开更新后的版本。"
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Save As and UART ROM writes update the Flash Tool bundled in compatible My Lab images, preserving newer copies and the rescue tool.",
+            "zh-Hant": "相容的 My Lab ROM 在另存新檔或透過 UART 寫入時會一併更新 Flash Tool，並保留較新的版本與救援程式。",
+            "zh-Hans": "兼容的 My Lab ROM 在另存新文件或通过 UART 写入时会一并更新 Flash Tool，并保留较新的版本与救援程序。"
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Read ROM streams full ROM backups to the computer in 64 KiB UART batches with Flash Tool v2.2.9.",
+            "zh-Hant": "更新至 Flash Tool v2.2.9 後，「讀取 ROM」會透過 UART 以 64 KiB 為一批，將完整 ROM 備份傳回電腦。",
+            "zh-Hans": "更新至 Flash Tool v2.2.9 后，“读取 ROM”会通过 UART 以 64 KiB 为一批，将完整 ROM 备份传回电脑。"
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Paradise UART recovery matches the saved write to the connected device. Writing to separate devices in different tabs keeps their recovery data separate.",
+            "zh-Hant": "Paradise 的 UART 救援會核對連接中的裝置與待續寫的資料。不同分頁寫入不同裝置時，各自保留救援資料。",
+            "zh-Hans": "Paradise 的 UART 恢复会核对已连接设备与待续写的数据。在不同标签页写入不同设备时，分别保留恢复数据。"
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "With Flash Tool v2.2.8, Fast UART transfer on Paradise groups eligible ROM asset writes into 64 KiB batches. The write confirmation shows the batch count.",
+            "zh-Hant": "Paradise 更新至 Flash Tool v2.2.8 後，快速 UART 傳輸會將符合條件的 ROM 素材以 64 KiB 批次寫入。寫入確認視窗會顯示批次數量。",
+            "zh-Hans": "Paradise 更新至 Flash Tool v2.2.8 后，快速 UART 传输会将符合条件的 ROM 素材以 64 KiB 批次写入。写入确认窗口会显示批次数量。"
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "6-in-1 export reclaims unused padding in sprite data when more space is needed to preserve saves after selecting a source ROM.",
+            "zh-Hant": "6 合 1 匯出在選擇來源 ROM 後若需要更多存檔空間，會回收圖像資料中的填充空間，以保留原有存檔。",
+            "zh-Hans": "6 合 1 导出在选择来源 ROM 后若需要更多存档空间，会回收图像数据中的填充空间，以保留原有存档。",
+            "ja": "元の ROM を選んだ後、セーブデータの保持に空き容量が足りない場合、6-in-1 の書き出し時に画像データの余白を再利用します。",
+            "ko": "원본 ROM을 선택한 뒤 저장 데이터를 보존할 공간이 부족하면 6-in-1 내보내기에서 이미지 데이터의 빈 공간을 확보합니다.",
+            "fr": "L’export 6-en-1 récupère l’espace de remplissage des images si nécessaire pour conserver les sauvegardes après la sélection d’une ROM source.",
+            "de": "Beim 6-in-1-Export wird bei Bedarf ungenutzter Platz in den Bilddaten freigegeben, um die Spielstände nach der Auswahl einer Quell-ROM zu behalten.",
+            "es": "La exportación 6 en 1 recupera el espacio de relleno de las imágenes cuando hace falta para conservar las partidas tras seleccionar una ROM de origen.",
+            "it": "L’esportazione 6 in 1 recupera lo spazio di riempimento delle immagini quando serve per conservare i salvataggi dopo aver scelto una ROM di origine.",
+            "pt": "A exportação 6 em 1 recupera o espaço de preenchimento das imagens quando necessário para preservar os jogos salvos após a escolha de uma ROM de origem."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "On Tropical and Glacier ROMs with imported Neon Planets content, affected Young characters now show their eyes in the cell view.",
+            "zh-Hant": "修正 Tropical 和 Glacier ROM 匯入霓虹星球內容後，部分青少年角色在細胞畫面中眼睛消失的問題。",
+            "zh-Hans": "修复 Tropical 和 Glacier ROM 导入霓虹星球内容后，部分青少年角色在细胞画面中眼睛消失的问题。",
+            "ja": "ネオンプラネットのコンテンツを取り込んだ Tropical と Glacier の ROM で、細胞画面に一部のヤング期キャラクターの目が表示されない問題を修正しました。",
+            "ko": "네온 플래닛 콘텐츠를 가져온 Tropical 및 Glacier ROM에서 일부 영 단계 캐릭터의 눈이 세포 화면에 표시되지 않는 문제를 수정했습니다.",
+            "fr": "Sur les ROM Tropical et Glacier avec du contenu Neon Planets importé, les yeux des personnages Young concernés sont de nouveau visibles dans la vue cellulaire.",
+            "de": "In Tropical- und Glacier-ROMs mit importierten Neon-Planets-Inhalten werden die Augen der betroffenen Young-Figuren in der Zellansicht wieder angezeigt.",
+            "es": "En las ROM Tropical y Glacier con contenido de Neon Planets importado, se han restaurado los ojos de los personajes Young afectados en la vista celular.",
+            "it": "Nelle ROM Tropical e Glacier con contenuti di Neon Planets importati, gli occhi dei personaggi Young interessati sono di nuovo visibili nella vista cellulare.",
+            "pt": "Nas ROMs Tropical e Glacier com conteúdo de Neon Planets importado, os olhos das personagens Young afetadas voltam a aparecer na vista celular."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Enable POINTS NEVER DROP in the on-device POINTS menu to keep your balance from decreasing. You can still earn points.",
+            "zh-Hant": "在裝置的 POINTS 選單開啟 POINTS NEVER DROP，點數就只增不減。",
+            "zh-Hans": "在设备的 POINTS 菜单开启 POINTS NEVER DROP，点数就只增不减。",
+            "ja": "本体の POINTS メニューで POINTS NEVER DROP をオンにすると、ポイントは増えても減らなくなります。",
+            "ko": "기기의 POINTS 메뉴에서 POINTS NEVER DROP를 켜면 포인트를 계속 얻을 수 있으며 잔액은 줄어들지 않습니다.",
+            "fr": "Activez POINTS NEVER DROP dans le menu POINTS de la console pour empêcher le solde de diminuer. Vous pouvez toujours gagner des points.",
+            "de": "Aktiviere POINTS NEVER DROP im POINTS-Menü des Geräts, damit dein Punktestand nicht sinkt. Du kannst weiterhin Punkte verdienen.",
+            "es": "Activa POINTS NEVER DROP en el menú POINTS del dispositivo para impedir que baje el saldo. Puedes seguir ganando puntos.",
+            "it": "Attiva POINTS NEVER DROP nel menu POINTS del dispositivo per impedire al saldo di diminuire. Puoi continuare a guadagnare punti.",
+            "pt": "Ative POINTS NEVER DROP no menu POINTS do aparelho para impedir que o saldo diminua. Você ainda pode ganhar pontos."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Choose whether to install the Egg Hunt, Planet Travel, and Tamapoint protection patches when exporting a ROM. Opening a ROM with an installed patch keeps that option selected.",
+            "zh-Hant": "匯出 ROM 前可選擇是否安裝尋蛋、星球旅行和點數只增不減補丁。開啟已安裝補丁的 ROM 時，會保留勾選狀態。",
+            "zh-Hans": "导出 ROM 前可选择是否安装寻蛋、星球旅行和点数只增不减补丁。打开已安装补丁的 ROM 时会保留勾选状态。",
+            "ja": "ROM の書き出し時に、たまご探し、惑星間移動、ポイントロックのパッチを個別に選べます。適用済みの ROM を開くと、該当する項目が選択されます。",
+            "ko": "ROM을 내보낼 때 알 찾기, 행성 여행, 타마포인트 잠금 패치의 설치 여부를 각각 선택할 수 있습니다. 패치가 설치된 ROM을 열면 해당 항목이 선택됩니다.",
+            "fr": "Choisissez à l’exportation de la ROM les correctifs à installer pour la chasse aux œufs, les voyages planétaires et le verrouillage des Tamapoints. À l’ouverture d’une ROM, les correctifs déjà installés sont cochés.",
+            "de": "Beim ROM-Export lässt sich auswählen, welche Patches für Eiersuche, Planetenreisen und Tamapunkte installiert werden. Beim Öffnen einer ROM sind bereits installierte Patches ausgewählt.",
+            "es": "Al exportar una ROM puedes elegir si instalas los parches de búsqueda de huevos, viajes entre planetas y bloqueo de Tamapuntos. Al abrir una ROM, se marcan los parches ya instalados.",
+            "it": "Quando esporti una ROM puoi scegliere se installare le patch per la caccia alle uova, i viaggi tra pianeti e il blocco dei Tamapunti. All’apertura di una ROM, le patch già installate sono selezionate.",
+            "pt": "Ao exportar uma ROM, você pode escolher se instala os patches de caça aos ovos, viagem entre planetas e bloqueio dos Tamapontos. Ao abrir uma ROM, os patches já instalados aparecem selecionados."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "The optional Points protection patch now supports My Lab and My Lab on Paradise. Enable POINTS NEVER DROP on the device to keep earning points without deductions.",
+            "zh-Hant": "「點數只增不減」選用補丁現已支援巨型樂園塔麻歌子及其樂園移植版。在裝置開啟 POINTS NEVER DROP，即可繼續獲得點數並防止扣點。",
+            "zh-Hans": "“点数只增不减”选用补丁现已支持巨型乐园拓麻歌子及其乐园移植版。在设备开启 POINTS NEVER DROP，即可继续获得点数并防止扣点。",
+            "ja": "ポイントが減らない追加パッチが My Lab と My Lab on Paradise に対応しました。本体で POINTS NEVER DROP を有効にすると、ポイントは増えても減りません。",
+            "ko": "포인트 차감 방지 선택 패치가 My Lab 및 My Lab on Paradise를 지원합니다. 기기에서 POINTS NEVER DROP을 켜면 포인트는 계속 쌓이고 줄어들지 않습니다.",
+            "fr": "Le correctif facultatif de protection des points prend désormais en charge My Lab et My Lab on Paradise. Activez POINTS NEVER DROP sur la console pour continuer à gagner des points sans en dépenser.",
+            "de": "Der optionale Punkteschutz unterstützt jetzt My Lab und My Lab on Paradise. Aktiviere POINTS NEVER DROP am Gerät, um weiter Punkte zu verdienen, ohne dass sie abgezogen werden.",
+            "es": "El parche opcional de protección de puntos ya es compatible con My Lab y My Lab on Paradise. Activa POINTS NEVER DROP en el dispositivo para seguir ganando puntos sin que se descuenten.",
+            "it": "La patch facoltativa per proteggere i punti supporta ora My Lab e My Lab on Paradise. Attiva POINTS NEVER DROP sul dispositivo per continuare a guadagnare punti senza perderli.",
+            "pt": "O patch opcional de proteção de pontos agora funciona no My Lab e no My Lab on Paradise. Ative POINTS NEVER DROP no aparelho para continuar ganhando pontos sem ter descontos."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Imported Neon Planets Kids can edit their food history under TAMA → CARE → NEON FOOD. The edited record is used at their next growth.",
+            "zh-Hant": "移植的霓虹星球幼年角色可從 TAMA → CARE → NEON FOOD 編輯食物紀錄，並在下一次成長時套用。",
+            "zh-Hans": "移植的霓虹星球幼年角色可从 TAMA → CARE → NEON FOOD 编辑食物记录，并在下一次成长时应用。",
+            "ja": "移植したネオンプラネットの幼年期キャラクターは TAMA → CARE → NEON FOOD で食事履歴を編集でき、次の成長時に反映されます。",
+            "ko": "이식한 네온 플래닛 유년기 캐릭터는 TAMA → CARE → NEON FOOD에서 식사 기록을 편집할 수 있으며, 다음 성장에 반영됩니다.",
+            "fr": "Pour les jeunes personnages importés de Neon Planets, modifiez l’historique des repas dans TAMA → CARE → NEON FOOD. Il sera utilisé lors de la prochaine évolution.",
+            "de": "Bei importierten jungen Neon-Planets-Charakteren kannst du den Essensverlauf unter TAMA → CARE → NEON FOOD bearbeiten. Er wird beim nächsten Wachstum berücksichtigt.",
+            "es": "Edita el historial de comida de los personajes infantiles importados de Neon Planets en TAMA → CARE → NEON FOOD. Se aplica en su siguiente evolución.",
+            "it": "Modifica la cronologia dei pasti dei personaggi giovani importati da Neon Planets in TAMA → CARE → NEON FOOD. Verrà usata alla prossima crescita.",
+            "pt": "Edite o histórico de refeições dos personagens infantis importados de Neon Planets em TAMA → CARE → NEON FOOD. Ele será usado na próxima evolução."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.198",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "The on-device GAMEPLAY menu groups planet travel and outdoor toy rules with separate switches for nighttime Egg Hunt and repeat hunts after the daily limit.",
+            "zh-Hant": "裝置新增 GAMEPLAY 選單，集中星球旅行、戶外玩具規則，以及夜間尋蛋和解除每日尋蛋上限的獨立開關。",
+            "zh-Hans": "设备新增 GAMEPLAY 菜单，集中星球旅行、户外玩具规则，以及夜间寻蛋和解除每日寻蛋上限的独立开关。",
+            "ja": "本体に GAMEPLAY メニューを追加しました。惑星間の移動と屋外のおもちゃの設定に加え、夜間のたまご探しと 1 日の上限を解除する設定を個別に切り替えられます。",
+            "ko": "기기에 GAMEPLAY 메뉴를 추가했습니다. 행성 이동과 야외 장난감 규칙을 설정하고, 야간 알 찾기와 하루 제한 해제를 각각 켤 수 있습니다.",
+            "fr": "Le menu GAMEPLAY de la console regroupe les règles de voyage entre planètes et des jouets d’extérieur, ainsi que deux réglages distincts pour la chasse aux œufs de nuit et après la limite quotidienne.",
+            "de": "Das GAMEPLAY-Menü des Geräts bündelt die Regeln für Planetenreisen und Außenspielzeug sowie separate Schalter für die Eiersuche bei Nacht und nach Erreichen des Tageslimits.",
+            "es": "El menú GAMEPLAY del dispositivo reúne las reglas de los viajes entre planetas y los juguetes de exterior, además de opciones independientes para buscar huevos de noche y tras alcanzar el límite diario.",
+            "it": "Il menu GAMEPLAY del dispositivo riunisce le regole per i viaggi tra pianeti e i giocattoli da esterno, con due opzioni separate per la caccia alle uova di notte e dopo il limite giornaliero.",
+            "pt": "O menu GAMEPLAY do dispositivo reúne as regras de viagens entre planetas e brinquedos ao ar livre, além de opções independentes para buscar ovos à noite e após o limite diário."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.192",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Special Food updates the Playdate sender when an older Jade Forest ROM still sends compressed Tama graphics that My Lab cannot display. Verified in an emulator and on hardware.",
+            "zh-Hant": "舊版 Jade Forest ROM 若仍會傳送 My Lab 無法顯示的壓縮塔麻圖層，套用特殊食物時會一併更新 Playdate 的傳送程式。已在模擬器與實機驗證。",
+            "zh-Hans": "旧版 Jade Forest ROM 若仍会发送 My Lab 无法显示的压缩拓麻图层，应用特殊食物时会一并更新 Playdate 的发送程序。已在模拟器和实机验证。",
+            "ja": "古い Jade Forest ROM が My Lab で表示できない圧縮画像を送信する場合、スペシャルフードの適用時にツーしんの送信処理を更新します。エミュレーターと実機で確認済みです。",
+            "ko": "이전 Jade Forest ROM이 My Lab에서 표시할 수 없는 압축 타마 이미지를 보내는 경우, 스페셜 푸드를 적용할 때 플레이데이트 전송 기능도 업데이트합니다. 에뮬레이터와 실기기에서 확인했습니다.",
+            "fr": "L’activation de la nourriture spéciale met à jour l’envoi des rencontres sur les anciennes ROM Jade Forest qui transmettent des images de Tama compressées que My Lab ne peut pas afficher. Correctif vérifié dans un émulateur et sur console.",
+            "de": "Beim Anwenden von Spezialspeisen wird die Übertragung für Spieltreffen aktualisiert, wenn eine ältere Jade-Forest-ROM komprimierte Tama-Grafiken sendet, die My Lab nicht anzeigen kann. Die Korrektur wurde im Emulator und auf dem Gerät geprüft.",
+            "es": "Al aplicar la comida especial se actualiza el envío de las citas si una ROM antigua de Jade Forest envía gráficos comprimidos de Tama que My Lab no puede mostrar. Corrección verificada en un emulador y en el dispositivo.",
+            "it": "Applicando il cibo speciale si aggiorna l’invio degli incontri se una vecchia ROM di Jade Forest trasmette immagini compresse dei Tama che My Lab non può visualizzare. Correzione verificata in un emulatore e sul dispositivo.",
+            "pt": "Ao aplicar a comida especial, a transmissão dos encontros é atualizada se uma ROM antiga de Jade Forest enviar gráficos compactados de Tamas que o My Lab não consegue exibir. Correção verificada em um emulador e no aparelho."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.191",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fit the researcher’s card award message to the Paradise screen when Screen Correction is enabled in My Lab on Paradise.",
+            "zh-Hant": "My Lab on Paradise 開啟「畫面修正」後，領取研究員卡片的提示會完整顯示在 Paradise 螢幕上。",
+            "zh-Hans": "My Lab on Paradise 开启「画面修正」后，领取研究员卡片的提示会完整显示在 Paradise 屏幕上。",
+            "ja": "My Lab on Paradise で画面補正を有効にすると、研究員カードを受け取ったときのメッセージが画面内に収まるようになりました。",
+            "ko": "My Lab on Paradise에서 화면 보정을 켜면 연구원 카드를 받았을 때 안내 문구가 화면 안에 모두 표시됩니다.",
+            "fr": "Dans My Lab on Paradise, le message de remise de la carte de chercheur s’affiche en entier lorsque la correction d’écran est activée.",
+            "de": "In My Lab on Paradise wird die Meldung zur erhaltenen Forscherkarte bei aktivierter Bildschirmkorrektur vollständig angezeigt.",
+            "es": "En My Lab on Paradise, el mensaje de entrega del carné de investigador se muestra completo al activar la corrección de pantalla.",
+            "it": "In My Lab on Paradise, il messaggio di consegna della tessera da ricercatore viene visualizzato per intero quando è attiva la correzione dello schermo.",
+            "pt": "Em My Lab on Paradise, a mensagem de recebimento do cartão de pesquisador aparece por inteiro quando a correção de tela está ativada."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.190",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Six-field ROMs select Land, Water, and Sky artwork in the egg-hunt opening and use the right characters in Matching Meals results.",
+            "zh-Hant": "六原野 ROM 的尋蛋開場會顯示陸地、水域與天空的原野素材，Matching Meals 結算會顯示正確的角色。",
+            "zh-Hans": "六原野 ROM 的寻蛋开场会显示陆地、水域与天空的原野素材，Matching Meals 结算会显示正确的角色。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.189",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Full My Lab UART writes check the primary boot area and Recovery support before writing. Detected risks require manual confirmation after a ten-second countdown.",
+            "zh-Hant": "巨型樂園塔麻歌子透過 UART 寫入整份 ROM 前，會檢查主開機區及救援功能。偵測到風險時，須等十秒後手動確認。",
+            "zh-Hans": "巨型乐园塔麻歌子通过 UART 写入整份 ROM 前，会检查主引导区及恢复功能。检测到风险时，须等十秒后手动确认。"
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "The six-field toy picker reads the correct field state for all six destinations. Neon Kids and Youngs keep their planet-specific food history icons. Shirotamas keeps the six-field scenery and no longer overwrites the scene return address.",
+            "zh-Hant": "戶外玩具選單會讀取六個目的原野各自的狀態。霓虹星球幼年及青少年角色的食物紀錄會顯示所屬星球的圖示。 修正 Shirotamas 場景切換時覆寫返回地址而當機的問題，保留六原野素材。",
+            "zh-Hans": "户外玩具菜单会读取六个目的原野各自的状态。霓虹星球幼年及青少年角色的食物记录会显示所属星球的图标。 修正 Shirotamas 场景切换时覆盖返回地址而崩溃的问题，保留六原野素材。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.186",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed updates for existing My Lab on Paradise ROMs that were incorrectly flagged as unsupported.",
+            "zh-Hant": "修正既有的巨型樂園塔麻歌子移植版 ROM 被誤判為不支援更新的問題。",
+            "zh-Hans": "修正已有的巨型乐园塔麻歌子移植版 ROM 被误判为不支持更新的问题。",
+            "ja": "既存の My Lab on Paradise ROM が非対応と誤判定され、更新できない問題を修正しました。",
+            "ko": "기존 My Lab on Paradise ROM이 지원되지 않는 것으로 잘못 표시되어 업데이트할 수 없던 문제를 수정했습니다.",
+            "fr": "Correction de la mise à jour des ROM My Lab on Paradise existantes signalées à tort comme incompatibles.",
+            "de": "Updates vorhandener My Lab on Paradise-ROMs funktionieren wieder, wenn diese fälschlich als nicht unterstützt erkannt wurden.",
+            "es": "Se corrigió la actualización de las ROM existentes de My Lab on Paradise que se marcaban erróneamente como incompatibles.",
+            "it": "Corretto l’aggiornamento delle ROM My Lab on Paradise esistenti segnalate per errore come non supportate.",
+            "pt": "Foi corrigida a atualização de ROMs existentes do My Lab on Paradise identificadas incorretamente como incompatíveis."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Flash Tool clears leftover low-battery warning text above the progress bar when the status changes.",
+            "zh-Hant": "Flash Tool 切換狀態時會清除進度條上方殘留的低電量警告文字。",
+            "zh-Hans": "Flash Tool 切换状态时会清除进度条上方残留的低电量警告文字。",
+            "ja": "Flash Tool は状態が変わると、進行バーの上に残った電池残量の警告を消去します。",
+            "ko": "Flash Tool의 상태가 바뀌면 진행률 표시줄 위에 남은 배터리 부족 경고가 지워집니다.",
+            "fr": "Flash Tool efface le texte d’alerte de batterie faible au-dessus de la barre de progression lors d’un changement d’état.",
+            "de": "Beim Statuswechsel entfernt Flash Tool verbliebenen Warntext zum niedrigen Batteriestand über der Fortschrittsleiste.",
+            "es": "Flash Tool borra el aviso de batería baja que quedaba sobre la barra de progreso al cambiar de estado.",
+            "it": "Al cambio di stato, Flash Tool rimuove il testo residuo dell’avviso di batteria scarica sopra la barra di avanzamento.",
+            "pt": "O Flash Tool limpa o aviso de bateria fraca que permanecia acima da barra de progresso ao mudar de estado."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Six-field ROMs use leftover flash pages for the shared save pool, so more existing slots fit when updating.",
+            "zh-Hant": "六原野 ROM 將剩餘的快閃記憶體頁面納入共用存檔池，更新時可容納更多既有存檔。",
+            "zh-Hans": "六原野 ROM 将剩余的闪存页纳入共用存档池，更新时可容纳更多已有存档。",
+            "ja": "6 フィールド ROM は未使用のフラッシュページを共用セーブ領域に加え、更新時により多くの既存スロットを保持できます。",
+            "ko": "6개 필드 ROM은 남은 플래시 페이지를 공용 저장 공간에 포함해 업데이트 시 기존 슬롯을 더 많이 보존할 수 있습니다.",
+            "fr": "Les ROM à six terrains utilisent les pages flash libres pour l’espace de sauvegarde partagé, ce qui permet de conserver davantage d’emplacements existants lors d’une mise à jour.",
+            "de": "ROMs mit sechs Feldern nutzen freie Flash-Seiten für den gemeinsamen Speicherbereich und können beim Update mehr vorhandene Spielstände behalten.",
+            "es": "Las ROM de seis campos usan las páginas flash libres para el espacio de guardado compartido y pueden conservar más ranuras al actualizar.",
+            "it": "Le ROM con sei campi usano le pagine flash libere per l’area di salvataggio condivisa e possono conservare più slot durante l’aggiornamento.",
+            "pt": "As ROMs de seis campos usam as páginas flash livres na área de dados guardados partilhada, permitindo conservar mais espaços existentes durante a atualização."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Remote Connection shows each device’s edition, protocol, traffic and sent content in its own card. A two-way activity indicator follows the actual UART traffic.",
+            "zh-Hant": "遠端連線以我方和對方卡片分別顯示裝置版本、協定、傳輸量與送出的內容，中間的雙向動畫會隨實際 UART 資料流動。",
+            "zh-Hans": "远程连接以我方和对方卡片分别显示设备版本、协议、传输量与发送的内容，中间的双向动画会随实际 UART 数据流动。",
+            "ja": "リモート接続では、各機器の機種、プロトコル、通信量、送信内容を個別に表示します。双方向の表示は実際の UART 通信に連動します。",
+            "ko": "원격 연결에서는 각 기기의 에디션, 프로토콜, 전송량, 보낸 콘텐츠를 별도로 표시합니다. 양방향 표시기는 실제 UART 통신을 반영합니다.",
+            "fr": "La connexion à distance affiche l’édition, le protocole, le trafic et le contenu envoyé dans une fiche par appareil. Un indicateur bidirectionnel suit le trafic UART réel.",
+            "de": "Die Fernverbindung zeigt Edition, Protokoll, Datenverkehr und gesendete Inhalte für jedes Gerät separat. Eine Anzeige folgt dem tatsächlichen UART-Verkehr in beide Richtungen.",
+            "es": "La conexión remota muestra la edición, el protocolo, el tráfico y el contenido enviado en una ficha para cada dispositivo. El indicador bidireccional sigue el tráfico UART real.",
+            "it": "La connessione remota mostra edizione, protocollo, traffico e contenuto inviato in una scheda per dispositivo. Un indicatore bidirezionale segue il traffico UART effettivo.",
+            "pt": "A ligação remota apresenta edição, protocolo, tráfego e conteúdo enviado num cartão por dispositivo. Um indicador bidirecional acompanha o tráfego UART real."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Six-field ROMs restore the Catching Poop vacuum, use the original Cleaning Dust and Matching Meals result animations, and show the right field artwork in Shirotamas and older egg-hunt cutscenes. Water uses rain effects.",
+            "zh-Hant": "六原野 ROM 修復捕便便的吸塵器、Cleaning Dust 與 Matching Meals 的結算動畫，並更正 Shirotamas 和舊版尋蛋過場的原野素材。水域會顯示下雨特效。",
+            "zh-Hans": "六原野 ROM 修复捕便便的吸尘器、Cleaning Dust 与 Matching Meals 的结算动画，并更正 Shirotamas 和旧版寻蛋过场的原野素材。水域会显示下雨特效。",
+            "ja": "6 フィールド ROM で Catching Poop の掃除機、Cleaning Dust と Matching Meals の結果アニメーションを復元し、Shirotamas と旧版のたまご探しの演出で正しいフィールド素材を表示します。水のフィールドでは雨が降ります。",
+            "ko": "6개 필드 ROM에서 Catching Poop의 청소기, Cleaning Dust와 Matching Meals의 결과 애니메이션을 복원했습니다. Shirotamas와 이전 달걀 찾기 장면에는 올바른 필드 이미지가 표시되고 물 필드에는 비 효과가 적용됩니다.",
+            "fr": "Les ROM à six terrains rétablissent l’aspirateur de Catching Poop et les animations de résultat d’origine de Cleaning Dust et Matching Meals. Les scènes de Shirotamas et des anciennes chasses aux œufs affichent les bons décors. Le terrain aquatique utilise la pluie.",
+            "de": "ROMs mit sechs Feldern stellen den Staubsauger in Catching Poop und die ursprünglichen Ergebnisanimationen in Cleaning Dust und Matching Meals wieder her. Shirotamas und ältere Eiersuchsequenzen zeigen passende Feldgrafiken. Im Wasserfeld regnet es.",
+            "es": "Las ROM de seis campos recuperan la aspiradora de Catching Poop y las animaciones originales de resultados de Cleaning Dust y Matching Meals. Shirotamas y las escenas antiguas de búsqueda de huevos muestran los gráficos correctos. El campo acuático usa lluvia.",
+            "it": "Le ROM con sei campi ripristinano l’aspirapolvere di Catching Poop e le animazioni originali dei risultati di Cleaning Dust e Matching Meals. Shirotamas e le vecchie scene di ricerca delle uova mostrano le immagini corrette. Nel campo acquatico piove.",
+            "pt": "As ROMs de seis campos recuperam o aspirador de Catching Poop e as animações originais de resultado de Cleaning Dust e Matching Meals. Shirotamas e as cenas antigas da caça aos ovos mostram as imagens corretas. O campo aquático usa efeitos de chuva."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Tropical and Glacier ROMs can display the original Neon Planets food cell icons when importing Neon content.",
+            "zh-Hant": "熱帶與冰原 ROM 匯入霓虹星球內容後，可顯示原版的食物細胞圖示。",
+            "zh-Hans": "热带与冰原 ROM 导入霓虹星球内容后，可显示原版的食物细胞图标。",
+            "ja": "Tropical と Glacier の ROM に Neon コンテンツを取り込むと、Neon Planets 本来の食べ物セルのアイコンを表示できます。",
+            "ko": "Tropical 및 Glacier ROM에 Neon 콘텐츠를 가져오면 Neon Planets의 원래 음식 세포 아이콘을 표시할 수 있습니다.",
+            "fr": "Après importation de contenu Neon, les ROM Tropical et Glacier peuvent afficher les icônes d’origine des cellules alimentaires de Neon Planets.",
+            "de": "Tropical- und Glacier-ROMs können beim Import von Neon-Inhalten die originalen Nahrungszellen-Symbole aus Neon Planets anzeigen.",
+            "es": "Las ROM Tropical y Glacier pueden mostrar los iconos originales de células de comida de Neon Planets al importar contenido Neon.",
+            "it": "Le ROM Tropical e Glacier possono mostrare le icone originali delle cellule del cibo di Neon Planets importando contenuti Neon.",
+            "pt": "As ROMs Tropical e Glacier podem mostrar os ícones originais das células de comida de Neon Planets ao importar conteúdo Neon."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Remote Connection shows which activity the other device is attempting and lists both protocols when they differ. It identifies both devices during Release to My Lab and Special Food, with previews of the character or food and its growth result.",
+            "zh-Hant": "遠端連線會顯示對方正在嘗試的活動。雙方協定不一致時，會列出各自的協定。釋放到 My Lab 和特殊食物也會辨識雙方裝置，並預覽傳送的角色、食物或預期養成結果。",
+            "zh-Hans": "远程连接会显示对方正在尝试的活动。双方协议不一致时，会列出各自的协议。释放到 My Lab 和特殊食物也会识别双方设备，并预览传送的角色、食物或预期养成结果。",
+            "ja": "リモート接続は相手が開始しようとしている遊びを表示し、プロトコルが異なる場合は双方の選択を表示します。My Lab へのリリースと特別な食べ物では両方の機器を識別し、キャラクターや食べ物、成長後の姿をプレビューします。",
+            "ko": "원격 연결은 상대 기기가 시도 중인 활동을 표시하고 프로토콜이 다르면 양쪽을 모두 보여 줍니다. My Lab으로 보내기와 특별한 음식에서는 양쪽 기기를 식별하고 캐릭터나 음식, 성장 결과를 미리 보여 줍니다.",
+            "fr": "La connexion à distance indique l’activité tentée par l’autre appareil et affiche les deux protocoles s’ils diffèrent. Elle identifie les appareils lors de l’envoi vers My Lab ou d’un transfert de nourriture spéciale et affiche un aperçu du personnage ou de la nourriture et du résultat de croissance.",
+            "de": "Die Fernverbindung zeigt die versuchte Aktivität des anderen Geräts und bei Abweichungen beide Protokolle. Beim Freilassen zu My Lab und bei Spezialfutter erkennt sie beide Geräte und zeigt eine Vorschau der Figur beziehungsweise des Futters und des Wachstumsergebnisses.",
+            "es": "La conexión remota muestra la actividad que intenta iniciar el otro dispositivo y enumera ambos protocolos si difieren. Identifica ambos dispositivos al liberar un personaje hacia My Lab o enviar comida especial y muestra una vista previa del personaje o de la comida y su resultado de crecimiento.",
+            "it": "La connessione remota mostra l’attività tentata dall’altro dispositivo ed entrambi i protocolli se sono diversi. Identifica entrambi i dispositivi durante il rilascio verso My Lab e l’invio di cibo speciale, con un’anteprima del personaggio o del cibo e del risultato di crescita.",
+            "pt": "A ligação remota mostra a atividade que o outro dispositivo está a tentar iniciar e apresenta os dois protocolos se forem diferentes. Identifica ambos durante a libertação para My Lab e o envio de comida especial, com pré-visualizações da personagem ou da comida e do resultado de crescimento."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "The ParaLink materials list links to board specifications, cable and connector examples, a 3D model, and a 3D printing service.",
+            "zh-Hant": "ParaLink 材料清單新增開發板規格、線材及接點範例、3D 模型和代印服務的參考連結。",
+            "zh-Hans": "ParaLink 材料清单新增开发板规格、线材及触点示例、3D 模型和代印服务的参考链接。",
+            "ja": "ParaLink の材料一覧に、ボードの仕様、ケーブルと端子の例、3D モデル、3D プリントサービスへのリンクを追加しました。",
+            "ko": "ParaLink 준비물 목록에 보드 사양, 케이블과 접점 예시, 3D 모델, 3D 프린팅 서비스 링크를 추가했습니다.",
+            "fr": "La liste du matériel ParaLink contient des liens vers les fiches des cartes, des exemples de câbles et de contacts, un modèle 3D et un service d’impression 3D.",
+            "de": "Die ParaLink-Materialliste verlinkt auf Platinendaten, Beispiele für Kabel und Kontakte, ein 3D-Modell und einen 3D-Druckservice.",
+            "es": "La lista de materiales de ParaLink incluye enlaces a las especificaciones de las placas, ejemplos de cables y contactos, un modelo 3D y un servicio de impresión 3D.",
+            "it": "L’elenco dei materiali di ParaLink include link alle specifiche delle schede, a esempi di cavi e contatti, a un modello 3D e a un servizio di stampa 3D.",
+            "pt": "A lista de materiais do ParaLink inclui ligações para as especificações das placas, exemplos de cabos e contactos, um modelo 3D e um serviço de impressão 3D."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Remote Connection no longer stalls when both devices start the connection at the same time or partway through a two-way transfer such as a Playdate.",
+            "zh-Hant": "修正遠端連線在雙方裝置同時開始連線，或在玩耍等雙向傳輸途中卡住的問題。",
+            "zh-Hans": "修正远程连接在双方设备同时开始连接，或在玩耍等双向传输途中卡住的问题。",
+            "ja": "両方の機器が同時に接続を開始したときや、プレイデートなどの双方向転送中にリモート接続が止まる問題を修正しました。",
+            "ko": "두 기기가 동시에 연결을 시작하거나 플레이데이트 같은 양방향 전송 도중 원격 연결이 멈추는 문제를 수정했습니다.",
+            "fr": "La connexion à distance ne se bloque plus lorsque les deux appareils démarrent en même temps ou pendant un transfert bidirectionnel, comme une rencontre.",
+            "de": "Die Fernverbindung bleibt nicht mehr hängen, wenn beide Geräte gleichzeitig starten oder bei einer beidseitigen Übertragung wie einem Spieltreffen.",
+            "es": "La conexión remota ya no se bloquea cuando ambos dispositivos empiezan al mismo tiempo ni durante una transferencia bidireccional, como una cita de juego.",
+            "it": "La connessione remota non si blocca più quando entrambi i dispositivi iniziano insieme o durante un trasferimento bidirezionale, come un incontro di gioco.",
+            "pt": "A ligação remota deixou de bloquear quando ambos os dispositivos iniciam a ligação ao mesmo tempo ou durante uma transferência bidirecional, como um encontro."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Remote Connection keeps its illustration and instructions visible after both players connect.",
+            "zh-Hant": "遠端連線在雙方連上後仍保留插圖與說明，連線前後外觀一致。",
+            "zh-Hans": "远程连接在双方连上后仍保留插图与说明，连接前后外观一致。",
+            "ja": "リモート接続は双方の接続後もイラストと案内を表示します。",
+            "ko": "원격 연결은 두 사용자가 접속한 후에도 그림과 안내를 계속 표시합니다.",
+            "fr": "La connexion à distance conserve l’illustration et les instructions une fois les deux joueurs connectés.",
+            "de": "Die Illustration und die Anleitung bleiben sichtbar, wenn beide Spieler verbunden sind.",
+            "es": "La conexión remota mantiene visibles la ilustración y las instrucciones tras conectarse ambos jugadores.",
+            "it": "La connessione remota mantiene visibili illustrazione e istruzioni dopo il collegamento di entrambi i giocatori.",
+            "pt": "A ligação remota mantém a ilustração e as instruções visíveis depois de ambos os jogadores se ligarem."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Game, DOOM and bridge instructions now refer to the ParaLab menu and the ParaLab bridge.",
+            "zh-Hant": "遊戲、DOOM 與連線橋接的說明改用「ParaLab 選單」與「ParaLab 連線橋接」名稱。",
+            "zh-Hans": "游戏、DOOM 与连接桥接的说明改用“ParaLab 菜单”与“ParaLab 连接桥接”名称。",
+            "ja": "ゲーム、DOOM、ブリッジの案内で「ParaLab メニュー」と「ParaLab ブリッジ」の名称を使用します。",
+            "ko": "게임, DOOM, 브리지 안내에 ParaLab 메뉴와 ParaLab 브리지라는 이름을 사용합니다.",
+            "fr": "Les instructions des jeux, de DOOM et du pont utilisent désormais les noms menu ParaLab et pont ParaLab.",
+            "de": "Die Anleitungen für Spiele, DOOM und die Brücke verwenden jetzt die Namen ParaLab-Menü und ParaLab-Brücke.",
+            "es": "Las instrucciones de juegos, DOOM y el puente usan ahora los nombres menú de ParaLab y puente de ParaLab.",
+            "it": "Le istruzioni per giochi, DOOM e bridge usano ora i nomi menu ParaLab e bridge ParaLab.",
+            "pt": "As instruções dos jogos, DOOM e ponte usam agora os nomes menu ParaLab e ponte ParaLab."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "The device menu, Flash Tool, sent planet names and exported ROM names now use the ParaLab name. Existing ROMs, saves, clocks, backups and browser data from earlier versions are still recognized and move to the new format automatically where possible.",
+            "zh-Hant": "裝置選單、Flash Tool、送出的行星名稱與匯出的 ROM 檔名改用 ParaLab 名稱。先前版本的 ROM、存檔、時鐘、備份與瀏覽器資料仍可辨識，並在可行時自動轉為新格式。",
+            "zh-Hans": "设备菜单、Flash Tool、发送的行星名称与导出的 ROM 文件名改用 ParaLab 名称。先前版本的 ROM、存档、时钟、备份与浏览器数据仍可识别，并在可行时自动转为新格式。",
+            "ja": "機器のメニュー、Flash Tool、送信する惑星名、書き出した ROM 名に ParaLab の名称を使用します。以前の ROM、セーブ、時計、バックアップ、ブラウザデータも認識し、可能な場合は新形式に自動移行します。",
+            "ko": "기기 메뉴, Flash Tool, 전송하는 행성 이름, 내보낸 ROM 이름에 ParaLab을 사용합니다. 이전 ROM, 저장 데이터, 시계, 백업, 브라우저 데이터도 인식하며 가능한 경우 새 형식으로 자동 전환합니다.",
+            "fr": "Le menu de l’appareil, Flash Tool, les noms de planètes envoyés et les noms des ROM exportées utilisent désormais ParaLab. Les anciennes ROM, sauvegardes, horloges, copies de secours et données du navigateur sont reconnues et migrent automatiquement quand c’est possible.",
+            "de": "Gerätemenü, Flash Tool, gesendete Planetennamen und exportierte ROM-Namen verwenden jetzt ParaLab. Ältere ROMs, Spielstände, Uhrdaten, Sicherungen und Browserdaten werden erkannt und wenn möglich automatisch umgestellt.",
+            "es": "El menú del dispositivo, Flash Tool, los nombres de planetas enviados y los nombres de ROM exportadas usan ahora ParaLab. Las ROM, partidas, datos de reloj, copias y datos del navegador anteriores se reconocen y se migran automáticamente cuando es posible.",
+            "it": "Il menu del dispositivo, Flash Tool, i nomi dei pianeti inviati e delle ROM esportate usano ora ParaLab. Le vecchie ROM, i salvataggi, gli orologi, i backup e i dati del browser sono riconosciuti e migrano automaticamente quando possibile.",
+            "pt": "O menu do dispositivo, o Flash Tool, os nomes de planetas enviados e os nomes das ROMs exportadas usam agora ParaLab. ROMs, jogos guardados, relógios, cópias e dados do navegador anteriores são reconhecidos e migram automaticamente quando possível."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "In Remote Connection, the answering device shows its protocol as soon as its data starts instead of after the transfer finishes.",
+            "zh-Hant": "遠端連線中，回應的一方在開始傳送資料時就會顯示協定，不必等傳輸完成。",
+            "zh-Hans": "远程连接中，回应的一方在开始发送数据时就会显示协议，不必等传输完成。",
+            "ja": "リモート接続では、応答側の機器がデータの送信を始めた時点でプロトコルを表示します。",
+            "ko": "원격 연결에서는 응답 기기가 데이터 전송을 시작하는 즉시 프로토콜이 표시됩니다.",
+            "fr": "Dans la connexion à distance, le protocole de l’appareil qui répond s’affiche dès le début de son envoi.",
+            "de": "Bei der Fernverbindung erscheint das Protokoll des antwortenden Geräts, sobald es Daten sendet.",
+            "es": "La conexión remota muestra el protocolo del dispositivo que responde en cuanto empieza a enviar datos.",
+            "it": "Nella connessione remota il protocollo del dispositivo che risponde appare appena questo inizia a inviare dati.",
+            "pt": "Na ligação remota, o protocolo do dispositivo que responde aparece assim que começa a enviar dados."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Tropical and Glacier ROMs with compressed six-field sprites now send minigame characters in the native format, so their eyes display correctly on the other device. Open and save an existing ROM to update it.",
+            "zh-Hant": "使用壓縮六場地圖片的 Tropical 與 Glacier ROM，玩小遊戲時改以原生格式送出角色，對方裝置上的眼睛不再破圖。開啟現有 ROM 並重新儲存即可更新。",
+            "zh-Hans": "使用压缩六场地图片的 Tropical 与 Glacier ROM，玩小游戏时改以原生格式发送角色，对方设备上的眼睛不再破图。打开现有 ROM 并重新保存即可更新。",
+            "ja": "6 フィールドのスプライトを圧縮した Tropical と Glacier の ROM は、ミニゲームのキャラクターを本来の形式で送信し、相手機器で目を正しく表示します。既存の ROM は開いて保存し直すと更新できます。",
+            "ko": "6개 필드 스프라이트를 압축한 Tropical 및 Glacier ROM은 미니게임 캐릭터를 기본 형식으로 보내 상대 기기에서 눈이 올바르게 표시됩니다. 기존 ROM은 열어서 다시 저장하면 업데이트됩니다.",
+            "fr": "Les ROM Tropical et Glacier à six terrains avec sprites compressés envoient les personnages de mini-jeu au format d’origine. Leurs yeux s’affichent correctement sur l’autre appareil. Ouvrez et enregistrez une ROM existante pour la mettre à jour.",
+            "de": "Tropical- und Glacier-ROMs mit komprimierten Sprites für sechs Felder senden Minispiel-Figuren im Originalformat. Auf dem anderen Gerät werden ihre Augen korrekt dargestellt. Zum Aktualisieren ein vorhandenes ROM öffnen und speichern.",
+            "es": "Las ROM Tropical y Glacier con sprites comprimidos de seis campos envían los personajes de minijuego en el formato original, por lo que sus ojos se muestran bien en el otro dispositivo. Para actualizar una ROM existente, ábrela y guárdala.",
+            "it": "Le ROM Tropical e Glacier con sprite compressi per sei campi inviano i personaggi dei minigiochi nel formato nativo, così gli occhi sono visualizzati correttamente sull’altro dispositivo. Apri e salva una ROM esistente per aggiornarla.",
+            "pt": "As ROMs Tropical e Glacier com imagens comprimidas de seis campos enviam as personagens de minijogo no formato nativo, para que os olhos apareçam corretamente no outro dispositivo. Abre e guarda uma ROM existente para a atualizar."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "A ROM already converted to Traditional Chinese opens again when the Chinese interface is selected before the translation fonts have loaded.",
+            "zh-Hant": "修正在翻譯字型尚未載入時，以中文介面開啟已轉為繁體中文的 ROM 會失敗的問題。",
+            "zh-Hans": "修正在翻译字型尚未加载时，以中文界面打开已转为繁体中文的 ROM 会失败的问题。",
+            "ja": "中国語の UI を選択した状態でも、翻訳フォントの読み込み前に繁体字中国語へ変換済みの ROM を開けるようにしました。",
+            "ko": "중국어 인터페이스를 선택한 상태에서 번역 글꼴을 불러오기 전에도 번체 중국어로 변환된 ROM을 열 수 있습니다.",
+            "fr": "Avec l’interface en chinois, une ROM déjà convertie en chinois traditionnel s’ouvre même avant le chargement des polices de traduction.",
+            "de": "Bei chinesischer Oberfläche lässt sich ein bereits in traditionelles Chinesisch konvertiertes ROM öffnen, bevor die Übersetzungsschriften geladen sind.",
+            "es": "Con la interfaz en chino, una ROM ya convertida a chino tradicional se abre aunque aún no se hayan cargado las fuentes de traducción.",
+            "it": "Con l’interfaccia in cinese, una ROM già convertita in cinese tradizionale si apre anche prima del caricamento dei caratteri della traduzione.",
+            "pt": "Com a interface em chinês, uma ROM já convertida para chinês tradicional abre mesmo antes de serem carregadas as fontes da tradução."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.166",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Creating and joining a Remote Connection room both require verification, and invitations open the USB adapter only after Join Room. The room closes if the other device sends data outside a connection activity. Detected Lab Items can be exported locally.",
+            "zh-Hant": "建立和加入遠端連線房間都需完成驗證，邀請連結須點選「加入房間」才會開啟 USB 轉接器。若對方裝置傳來連線項目以外的資料，房間會關閉。偵測到的 Lab Item 可在本機匯出。",
+            "zh-Hans": "创建和加入远程连接房间都需完成验证，邀请链接须点击「加入房间」才会打开 USB 转接器。若对方设备发送连线项目以外的数据，房间会关闭。检测到的 Lab Item 可在本地导出。"
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Lab Item archives now export as .ARC. Existing .ARC2 files still open. ROM and ZIP imports validate archive bounds before allocation, and the Flash Tool rejects out-of-range requests.",
+            "zh-Hant": "Lab Item 匯出改用 .ARC，舊版 .ARC2 仍可開啟。ROM 和 ZIP 匯入會先檢查封存範圍再配置記憶體，Flash 工具也會拒絕超出容量的請求。",
+            "zh-Hans": "Lab Item 导出改用 .ARC，旧版 .ARC2 仍可打开。ROM 和 ZIP 导入会先检查归档范围再分配内存，Flash 工具也会拒绝超出容量的请求。"
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "The website loads language and conversion data when needed. ParaLink ROM updates reuse the verified firmware download and share identical assets across boards. Unchanged catalog files stay cached after updates.",
+            "zh-Hant": "網頁按需載入介面語言和轉換資料。ParaLink 的 ROM 模式更新會重用已驗證的韌體下載，相同資源也由兩款機型共用。更新後未變動的目錄檔案會沿用瀏覽器快取。",
+            "zh-Hans": "网页按需加载界面语言和转换数据。ParaLink 的 ROM 模式更新会复用已验证的固件下载，相同资源也由两款机型共享。更新后未变动的目录文件会沿用浏览器缓存。"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.165",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Remote Connection pairs two Paradise consoles by code or invitation link for native activities such as Playdate and Gifts. Pairing codes can be copied and pasted. An invitation link joins automatically when the authorized USB adapter can be identified.",
+            "zh-Hant": "新增「遠端連線」分頁，可用限時配對碼或邀請連結配對，再於裝置上選擇玩耍、交換道具等連線項目。配對碼可一鍵複製並貼上。若可辨識已授權的 USB 轉接器，開啟邀請連結便會自動加入。",
+            "zh-Hans": "新增「远程连接」页面，可用限时配对码或邀请链接配对，再在设备上选择玩耍、交换道具等连接项目。配对码可一键复制并粘贴。若可识别已授权的 USB 转接器，打开邀请链接便会自动加入。",
+            "ja": "リモート通信を追加。期限付きコードまたは招待リンクで接続し、本体で「あそぶ」や「アイテムこうかん」などを選べます。ペアリングコードはコピーと貼り付けができます。認証済みの USB アダプターを特定できる場合は、招待リンクを開くと自動で参加します。",
+            "ko": "원격 연결을 추가했습니다. 유효 기간이 있는 코드나 초대 링크로 연결한 뒤 기기에서 놀기나 아이템 교환을 선택할 수 있습니다. 페어링 코드를 복사해 붙여넣을 수 있습니다. 권한이 부여된 USB 어댑터를 식별할 수 있으면 초대 링크를 열 때 자동으로 참가합니다.",
+            "fr": "La connexion à distance relie deux Paradise par code temporaire ou lien d’invitation. Choisissez ensuite S’amuser, Cadeaux ou une autre activité sur les appareils. Le code d’association peut être copié et collé. Le lien d’invitation permet de rejoindre automatiquement la salle si l’adaptateur USB autorisé peut être identifié.",
+            "de": "Die Fernverbindung koppelt zwei Paradise-Geräte per befristetem Code oder Einladungslink. Playdate und Geschenketausch werden am Gerät ausgewählt. Der Kopplungscode lässt sich kopieren und einfügen. Wenn der autorisierte USB-Adapter eindeutig erkannt wird, führt der Einladungslink automatisch in den Raum.",
+            "es": "La conexión remota vincula dos Paradise por código temporal o enlace de invitación. Después se puede elegir Cita jugar, Regalos u otra actividad en los dispositivos. El código de emparejamiento se puede copiar y pegar. El enlace de invitación permite unirse automáticamente cuando se identifica el adaptador USB autorizado.",
+            "it": "La connessione remota collega due Paradise con un codice a scadenza o un link di invito. Scegli Divertirsi, Regali o un’altra attività sui dispositivi. Il codice di abbinamento si può copiare e incollare. Il link di invito consente di entrare automaticamente quando è possibile identificare l’adattatore USB autorizzato.",
+            "pt": "A ligação à distância emparelha dois Paradise por código temporário ou ligação de convite. Depois, escolhe-se Diversão, Presentes ou outra atividade nos dispositivos. O código de emparelhamento pode ser copiado e colado. A ligação de convite permite entrar automaticamente quando é possível identificar o adaptador USB autorizado."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Remote Connection shows when the daily relay quota resets and restores a waiting room after a reload.",
+            "zh-Hant": "遠端連線會顯示每日中繼額度的重設時間。重新整理後可回到等待中的房間。",
+            "zh-Hans": "远程连接会显示每日中继额度的重置时间。刷新后可回到等待中的房间。",
+            "ja": "リモート通信では中継サービスの1日分の利用枠がリセットされる時刻が表示されます。再読み込み後は待機中のルームに戻れます。",
+            "ko": "원격 연결에 일일 중계 할당량 초기화 시간이 표시됩니다. 새로고침 후 대기 중인 방으로 돌아갈 수 있습니다.",
+            "fr": "La connexion à distance affiche l’heure de réinitialisation du quota journalier du relais. Une salle en attente peut être reprise après rechargement de la page.",
+            "de": "Die Fernverbindung zeigt, wann das tägliche Relay-Kontingent zurückgesetzt wird. Ein wartender Raum kann nach dem Neuladen wieder geöffnet werden.",
+            "es": "La conexión remota indica cuándo se restablece la cuota diaria del servidor. Tras recargar la página, puedes volver a una sala en espera.",
+            "it": "La connessione remota mostra quando si ripristina la quota giornaliera del relay. Dopo aver ricaricato la pagina, puoi rientrare in una stanza in attesa.",
+            "pt": "A ligação à distância mostra quando a quota diária do servidor é reposta. Após recarregar a página, é possível regressar a uma sala em espera."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.141",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Completed ParaLink page translations for wiring, button controls and USB update messages.",
+            "zh-Hant": "補齊 ParaLink 頁面的接線指引、按鍵操作和 USB 更新訊息翻譯。",
+            "zh-Hans": "补齐 ParaLink 页面的接线指引、按键操作和 USB 更新消息翻译。",
+            "ja": "ParaLink ページの配線、ボタン操作、USB 更新メッセージの翻訳を補いました。",
+            "ko": "ParaLink 페이지의 배선, 버튼 조작, USB 업데이트 메시지 번역을 보완했습니다.",
+            "fr": "Traductions complétées pour le câblage, les boutons et les messages de mise à jour USB sur la page ParaLink.",
+            "de": "Übersetzungen für Verkabelung, Tastenbedienung und USB-Update-Meldungen auf der ParaLink-Seite ergänzt.",
+            "es": "Se completaron las traducciones del cableado, los botones y los mensajes de actualización USB de ParaLink.",
+            "it": "Completate le traduzioni di cablaggio, comandi e messaggi di aggiornamento USB nella pagina ParaLink.",
+            "pt": "Foram completadas as traduções das ligações, dos botões e das mensagens de atualização USB na página do ParaLink."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.139",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added 17 Lab Sticker Codes and 9 Shop Codes.",
+            "zh-Hant": "新增 17 組研究所貼紙代碼和 9 組商店代碼。",
+            "zh-Hans": "新增 17 组研究所贴纸代码和 9 组商店代码。",
+            "ja": "ラボステッカーコード17件とショップコード9件を追加しました。",
+            "ko": "연구소 스티커 코드 17개와 상점 코드 9개를 추가했습니다.",
+            "fr": "Ajout de 17 codes de stickers du labo et de 9 codes de la boutique.",
+            "de": "17 Labor-Sticker-Codes und 9 Shop-Codes hinzugefügt.",
+            "es": "Se añadieron 17 códigos de pegatinas del laboratorio y 9 códigos de la tienda.",
+            "it": "Aggiunti 17 codici adesivo del laboratorio e 9 codici del negozio.",
+            "pt": "Foram adicionados 17 códigos de adesivos do laboratório e 9 códigos da loja."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "ParaLink 0.1.18 adds 9 Lab Items, lists all 39 Lab Sticker Codes, and shows Shop Codes in gift details.",
+            "zh-Hant": "ParaLink 0.1.18 新增 9 個研究所物品，收錄全部 39 組研究所貼紙代碼，並在禮物詳情顯示商店代碼。",
+            "zh-Hans": "ParaLink 0.1.18 新增 9 个研究所物品，收录全部 39 组研究所贴纸代码，并在礼物详情显示商店代码。",
+            "ja": "ParaLink 0.1.18 でラボアイテム9点を追加し、全39件のラボステッカーコードと、ギフトの詳細でショップコードを確認できます。",
+            "ko": "ParaLink 0.1.18에서 연구소 아이템 9개를 추가하고, 스티커 코드 39개와 선물 상세의 상점 코드를 제공합니다.",
+            "fr": "ParaLink 0.1.18 ajoute 9 objets du labo, liste les 39 codes de stickers et affiche les codes de la boutique dans les détails des cadeaux.",
+            "de": "ParaLink 0.1.18 ergänzt 9 Laborartikel, listet alle 39 Labor-Sticker-Codes und zeigt Shop-Codes in den Geschenkdetails.",
+            "es": "ParaLink 0.1.18 añade 9 objetos del laboratorio, incluye los 39 códigos de pegatinas y muestra los códigos de tienda en los detalles de los regalos.",
+            "it": "ParaLink 0.1.18 aggiunge 9 oggetti del laboratorio, include tutti i 39 codici adesivo e mostra i codici negozio nei dettagli dei regali.",
+            "pt": "O ParaLink 0.1.18 adiciona 9 itens do laboratório, reúne os 39 códigos de adesivos e mostra códigos da loja nos detalhes dos presentes."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "On phones, open the site menu for navigation and language settings. Device Console and UART tools now use dropdowns.",
+            "zh-Hant": "手機版可展開頁首選單切換頁面和語言，裝置控制台和 UART 工具改用下拉選單。",
+            "zh-Hans": "手机版可展开页首菜单切换页面和语言，设备控制台和 UART 工具改用下拉菜单。",
+            "ja": "スマートフォンでは、ヘッダーのメニューからページや言語を切り替えられます。デバイスコンソールと UART ツールはドロップダウンになりました。",
+            "ko": "모바일에서는 상단 메뉴에서 페이지와 언어를 바꿀 수 있습니다. 기기 콘솔과 UART 도구는 드롭다운으로 선택합니다.",
+            "fr": "Sur mobile, ouvrez le menu du site pour naviguer et changer de langue. La console et les outils UART utilisent des listes déroulantes.",
+            "de": "Auf dem Smartphone bündelt das Seitenmenü Navigation und Sprachauswahl. Gerätekonsole und UART-Werkzeuge verwenden Auswahllisten.",
+            "es": "En el móvil, abre el menú del sitio para navegar y cambiar el idioma. La consola y las herramientas UART usan listas desplegables.",
+            "it": "Su smartphone, apri il menu del sito per navigare e cambiare lingua. La console e gli strumenti UART usano menu a discesa.",
+            "pt": "No telemóvel, abra o menu do site para navegar e mudar o idioma. A consola e as ferramentas UART usam listas pendentes."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Filled in missing translations for the ParaLink USB updater, including its options and progress messages.",
+            "zh-Hant": "補齊 ParaLink USB 更新介面的選項與進度訊息翻譯。",
+            "zh-Hans": "补齐 ParaLink USB 更新界面的选项和进度消息翻译。",
+            "ja": "ParaLink の USB 更新画面で、更新オプションや進行状況の表示に不足していた翻訳を追加しました。",
+            "ko": "ParaLink USB 업데이트 화면의 옵션과 진행 메시지에 빠져 있던 번역을 추가했습니다.",
+            "fr": "Ajout des traductions manquantes pour les options et les messages de progression de la mise à jour USB de ParaLink.",
+            "de": "Fehlende Übersetzungen für Optionen und Fortschrittsmeldungen beim ParaLink-USB-Update ergänzt.",
+            "es": "Se añadieron las traducciones que faltaban en las opciones y los mensajes de progreso de la actualización USB de ParaLink.",
+            "it": "Aggiunte le traduzioni mancanti per le opzioni e i messaggi di avanzamento dell’aggiornamento USB di ParaLink.",
+            "pt": "Foram adicionadas as traduções em falta das opções e das mensagens de progresso da atualização USB do ParaLink."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.136",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "My Lab ROM writes preserve a newer Flash Tool already installed on the device.",
+            "zh-Hant": "寫入 My Lab ROM 時會保留裝置上已安裝的較新版 Flash Tool。",
+            "zh-Hans": "写入 My Lab ROM 时会保留设备上已安装的较新版 Flash Tool。",
+            "ja": "My Lab の ROM 書き込み時に、本体にインストール済みの新しい Flash Tool を保持します。",
+            "ko": "My Lab ROM을 쓸 때 기기에 설치된 최신 Flash Tool을 유지합니다.",
+            "fr": "L’écriture d’une ROM My Lab conserve la version plus récente de Flash Tool déjà installée sur l’appareil.",
+            "de": "Beim Schreiben eines My-Lab-ROMs bleibt eine neuere, bereits installierte Version von Flash Tool erhalten.",
+            "es": "Al escribir una ROM de My Lab se conserva la versión más reciente de Flash Tool instalada en el dispositivo.",
+            "it": "La scrittura di una ROM My Lab conserva la versione più recente di Flash Tool già installata sul dispositivo.",
+            "pt": "A gravação de uma ROM do My Lab preserva a versão mais recente do Flash Tool instalada no dispositivo."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "The original My Lab can read the last saved time and set the device clock after the RTC counter resets.",
+            "zh-Hant": "原版 My Lab 的 RTC 計數器重置後，可讀取上次存檔時間並重新設定裝置時鐘。",
+            "zh-Hans": "原版 My Lab 的 RTC 计数器重置后，可读取上次保存时间并重新设置设备时钟。",
+            "ja": "初代 My Lab で RTC カウンターがリセットされた後に、最後に保存した時刻を読み出して本体時計を再設定できます。",
+            "ko": "오리지널 My Lab의 RTC 카운터가 초기화된 뒤 마지막 저장 시각을 읽고 기기 시계를 다시 설정할 수 있습니다.",
+            "fr": "Après la réinitialisation du compteur RTC, le My Lab d’origine peut lire la dernière heure enregistrée et régler l’horloge de l’appareil.",
+            "de": "Nach dem Zurücksetzen des RTC-Zählers kann das ursprüngliche My Lab die zuletzt gespeicherte Zeit anzeigen und die Geräteuhr neu einstellen.",
+            "es": "Tras reiniciarse el contador RTC, el My Lab original puede leer la última hora guardada y ajustar de nuevo el reloj del dispositivo.",
+            "it": "Dopo un azzeramento del contatore RTC, il My Lab originale può leggere l’ultima ora salvata e reimpostare l’orologio del dispositivo.",
+            "pt": "Depois que o contador RTC é reiniciado, o My Lab original pode ler a última hora salva e ajustar o relógio do dispositivo."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Lab Items show official acquisition details and link to announcements in the selected language when available.",
+            "zh-Hant": "研究所物品新增官方取得資訊，並依介面語系連到可用的官方文章。",
+            "zh-Hans": "研究所物品新增官方获取信息，并按界面语言链接至可用的官方文章。",
+            "ja": "ラボアイテムに公式入手情報を追加し、利用できる場合は表示言語の公式記事にリンクします。",
+            "ko": "연구소 아이템에 공식 획득 정보를 추가하고, 해당 언어의 공식 기사가 있으면 연결합니다.",
+            "fr": "Les objets du labo affichent leur mode d’obtention et renvoient aux annonces officielles dans la langue choisie, si disponibles.",
+            "de": "Laborartikel zeigen offizielle Angaben zum Erhalt und verlinken nach Möglichkeit auf Artikel in der gewählten Sprache.",
+            "es": "Los objetos del laboratorio muestran cómo obtenerlos y enlazan a los anuncios oficiales en el idioma elegido cuando están disponibles.",
+            "it": "Gli oggetti del laboratorio mostrano come ottenerli e rimandano agli annunci ufficiali nella lingua selezionata, se disponibili.",
+            "pt": "Os itens do laboratório mostram como obtê-los e vinculam aos anúncios oficiais no idioma selecionado, quando disponíveis."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added an automatic ROM write confirmation setting with a three-second countdown in the final confirmation dialog.",
+            "zh-Hant": "新增可記住的 ROM 自動寫入確認。啟用後，最後的確認視窗會倒數 3 秒，期間可取消或立即寫入。",
+            "zh-Hans": "新增可记住的 ROM 自动写入确认。启用后，最后的确认窗口会倒计时 3 秒，期间可取消或立即写入。",
+            "ja": "ROM 書き込みの自動確定設定を追加しました。最終確認画面で 3 秒のカウントダウンが始まり、キャンセルや即時開始ができます。",
+            "ko": "ROM 쓰기 자동 확인 설정을 추가했습니다. 최종 확인 창에서 3초 동안 취소하거나 즉시 쓸 수 있습니다.",
+            "fr": "Ajout d’un réglage de confirmation automatique de l’écriture de la ROM avec un compte à rebours de 3 secondes dans la confirmation finale.",
+            "de": "Neue Einstellung zur automatischen Bestätigung von ROM-Schreibvorgängen mit einem 3-Sekunden-Countdown im letzten Dialog.",
+            "es": "Nueva opción para confirmar automáticamente la escritura de la ROM con una cuenta atrás de 3 segundos en la confirmación final.",
+            "it": "Nuova opzione per confermare automaticamente la scrittura della ROM con un conto alla rovescia di 3 secondi nella conferma finale.",
+            "pt": "Nova opção para confirmar automaticamente a gravação da ROM com uma contagem regressiva de 3 segundos na confirmação final."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added three items to the Lab Items catalog: Clay Figure, Display Case, and Homemade Waterfall.",
+            "zh-Hant": "研究所物品目錄新增泥偶、展示台和手工瀑布。",
+            "zh-Hans": "研究所物品目录新增泥偶、展示台和手工瀑布。",
+            "ja": "ラボアイテムのカタログに、めめどぐう、てんじだい、てづくりのたきを追加。",
+            "ko": "연구소 아이템 목록에 점토 인형, 전시대, 수제 폭포를 추가했어요.",
+            "fr": "Ajout de la figurine en argile, du présentoir et de la cascade faite maison au catalogue du labo.",
+            "de": "Tonfigur, Display-Sockel und selbstgebauten Wasserfall zum Laborartikel-Katalog hinzugefügt.",
+            "es": "Añade la figura, el expositor y la cascada casera al catálogo del laboratorio.",
+            "it": "Aggiunte la statuetta in argilla, la base espositiva e la cascata fatta a mano al catalogo del laboratorio.",
+            "pt": "Adiciona a argila, a base de exibição e a cascata artesanal ao catálogo do laboratório."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Set the My Lab on Paradise brightness correction to 0 and removed the LCD test menu.",
+            "zh-Hant": "My Lab on Paradise 的亮度校正基準改為 0，並移除 LCD 測試選單。",
+            "zh-Hans": "My Lab on Paradise 的亮度校正基准改为 0，并移除 LCD 测试菜单。",
+            "ja": "My Lab on Paradise の明るさ補正を 0 に設定し、LCD テストメニューを削除しました。",
+            "ko": "My Lab on Paradise의 밝기 보정 기준을 0으로 설정하고 LCD 테스트 메뉴를 제거했습니다.",
+            "fr": "La correction de luminosité de My Lab on Paradise passe à 0 et le menu de test LCD a été retiré.",
+            "de": "Die Helligkeitskorrektur für My Lab on Paradise wurde auf 0 gesetzt und das LCD-Testmenü entfernt.",
+            "es": "Se ajustó a 0 la corrección de brillo de My Lab on Paradise y se retiró el menú de prueba LCD.",
+            "it": "La correzione della luminosità di My Lab on Paradise è ora 0 e il menu di prova LCD è stato rimosso.",
+            "pt": "A correção de brilho do My Lab on Paradise foi definida como 0 e o menu de teste do LCD foi removido."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Improved animation pacing in My Lab on Paradise by speeding up LCD transfers and correcting frame synchronization.",
+            "zh-Hant": "加快 LCD 畫面傳輸並修正同步計數，改善 My Lab on Paradise 的動畫播放速度。",
+            "zh-Hans": "加快 LCD 画面传输并修正同步计数，改善 My Lab on Paradise 的动画播放速度。",
+            "ja": "LCD への画面転送を高速化し、フレーム同期を修正して、My Lab on Paradise のアニメーション速度を改善しました。",
+            "ko": "LCD 전송 속도를 높이고 프레임 동기화를 수정해 My Lab on Paradise의 애니메이션 재생 속도를 개선했습니다.",
+            "fr": "La cadence des animations de My Lab on Paradise a été améliorée en accélérant les transferts LCD et en corrigeant la synchronisation des images.",
+            "de": "Schnellere LCD-Übertragungen und eine korrigierte Bildsynchronisation verbessern die Animationsgeschwindigkeit in My Lab on Paradise.",
+            "es": "Se mejoró el ritmo de las animaciones en My Lab on Paradise al acelerar las transferencias a la pantalla LCD y corregir la sincronización de fotogramas.",
+            "it": "La velocità delle animazioni in My Lab on Paradise è migliorata grazie a trasferimenti LCD più rapidi e alla correzione della sincronizzazione dei fotogrammi.",
+            "pt": "O ritmo das animações em My Lab on Paradise foi aprimorado com transferências mais rápidas para o LCD e a correção da sincronização de quadros."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "The USB notification from ParaLink v0.1.16 opens the Device page in ParaLab.",
+            "zh-Hant": "點選 ParaLink v0.1.16 插入 USB 時顯示的通知，可直接開啟 ParaLab 的「裝置」頁。",
+            "zh-Hans": "点击 ParaLink v0.1.16 插入 USB 时显示的通知，可直接打开 ParaLab 的“设备”页。",
+            "ja": "ParaLink v0.1.16 を USB で接続したときの通知から、ParaLab のデバイスページを直接開けます。",
+            "ko": "ParaLink v0.1.16을 USB로 연결할 때 표시되는 알림을 누르면 ParaLab의 기기 페이지가 열려요.",
+            "fr": "La notification USB de ParaLink v0.1.16 ouvre directement la page Appareil de ParaLab.",
+            "de": "Die USB-Benachrichtigung von ParaLink v0.1.16 öffnet direkt die Geräteseite in ParaLab.",
+            "es": "La notificación USB de ParaLink v0.1.16 abre directamente la página Dispositivo de ParaLab.",
+            "it": "La notifica USB di ParaLink v0.1.16 apre direttamente la pagina Dispositivo di ParaLab.",
+            "pt": "A notificação USB do ParaLink v0.1.16 abre diretamente a página Dispositivo do ParaLab."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added a Close ROM action to return to Start.",
+            "zh-Hant": "新增「關閉 ROM」，可直接返回開始頁。",
+            "zh-Hans": "新增“关闭 ROM”，可直接返回开始页。",
+            "ja": "「ROMを閉じる」操作でホームに戻れるようになりました。",
+            "ko": "ROM을 닫고 시작 화면으로 돌아가는 기능을 추가했어요.",
+            "fr": "La commande « Fermer la ROM » permet de revenir à l’accueil.",
+            "de": "Mit „ROM schließen“ gelangst du zurück zur Startseite.",
+            "es": "La opción «Cerrar ROM» permite volver a Inicio.",
+            "it": "Con «Chiudi ROM» puoi tornare alla pagina iniziale.",
+            "pt": "A opção «Fechar ROM» permite voltar à página inicial."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Kept Flash Tool from downgrading when writing a My Lab on Paradise ROM.",
+            "zh-Hant": "修正重寫 My Lab 移植 ROM 時 Flash Tool 被降版。",
+            "zh-Hans": "修正重写 My Lab 移植 ROM 时 Flash Tool 被降级。",
+            "ja": "Paradise 版 My Lab の ROM 書き込み時に Flash Tool が旧版へ戻る問題を修正。",
+            "ko": "Paradise 이식판 My Lab ROM을 쓸 때 Flash Tool이 이전 버전으로 돌아가는 문제를 수정했어요.",
+            "de": "Downgrade des Flash Tools beim Schreiben einer My Lab-ROM für Paradise behoben.",
+            "es": "Corregido el descenso de versión de Flash Tool al escribir ROM de My Lab en Paradise.",
+            "fr": "Correction du retour à une ancienne version de Flash Tool lors de l’écriture de My Lab sur Paradise.",
+            "it": "Corretto il ritorno a una versione precedente di Flash Tool scrivendo una ROM My Lab su Paradise.",
+            "pt": "Corrigida a volta a uma versão anterior do Flash Tool ao gravar uma ROM My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Restored clock reading and setting after an RTC reset on My Lab on Paradise.",
+            "zh-Hant": "修正 My Lab 移植版在時鐘重置後無法讀取或設定時間。",
+            "zh-Hans": "修正 My Lab 移植版在时钟重置后无法读取或设置时间。",
+            "ja": "Paradise 版 My Lab で時計のリセット後に時刻を読み取り・設定できるように修正。",
+            "ko": "Paradise 이식판 My Lab의 시계가 초기화된 뒤 시간을 읽고 설정할 수 있도록 수정했어요.",
+            "de": "Lesen und Einstellen der Uhr nach einem Reset bei My Lab auf Paradise korrigiert.",
+            "es": "Restaurada la lectura y el ajuste del reloj tras reiniciarlo en My Lab en Paradise.",
+            "fr": "Lecture et réglage de l’heure rétablis après une réinitialisation sur My Lab sur Paradise.",
+            "it": "Ripristinate la lettura e la regolazione dell’ora dopo un reset in My Lab su Paradise.",
+            "pt": "Restauradas a leitura e a configuração da hora após reiniciar o relógio no My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Adjusted display timing for My Lab on Paradise.",
+            "zh-Hant": "調整 My Lab 移植版的畫面傳輸時序。",
+            "zh-Hans": "调整 My Lab 移植版的画面传输时序。",
+            "ja": "Paradise 版 My Lab の画面転送タイミングを調整。",
+            "ko": "Paradise 이식판 My Lab의 화면 전송 타이밍을 조정했어요.",
+            "fr": "Ajustement de la transmission d’affichage de My Lab sur Paradise.",
+            "de": "Bildübertragung für My Lab auf Paradise angepasst.",
+            "es": "Ajustados los tiempos de pantalla de My Lab en Paradise.",
+            "it": "Regolati i tempi di trasmissione dello schermo di My Lab su Paradise.",
+            "pt": "Ajustados os tempos de transmissão da tela de My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added the Change Log page.",
+            "zh-Hant": "新增更新紀錄頁。",
+            "zh-Hans": "新增更新日志页。",
+            "ja": "変更履歴ページを追加。",
+            "ko": "변경 내역 페이지를 추가했어요.",
+            "fr": "Ajout de l’historique des versions.",
+            "de": "Änderungsprotokoll ergänzt.",
+            "es": "Nuevo historial de cambios.",
+            "it": "Aggiunto il registro delle modifiche.",
+            "pt": "Adicionado o histórico de alterações."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Corrected display settings for My Lab on Paradise.",
+            "zh-Hant": "修正 My Lab 移植版的顯示設定。",
+            "zh-Hans": "修正 My Lab 移植版的显示设置。",
+            "ja": "Paradise 版 My Lab の表示設定を修正。",
+            "ko": "Paradise 이식판 My Lab의 화면 설정을 수정했어요.",
+            "fr": "Réglages d’affichage de My Lab sur Paradise corrigés.",
+            "de": "Anzeigeeinstellungen für My Lab auf Paradise korrigiert.",
+            "es": "Corregidos los ajustes de pantalla de My Lab en Paradise.",
+            "it": "Corrette le impostazioni dello schermo di My Lab su Paradise.",
+            "pt": "Corrigidas as configurações de tela de My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Renamed the companion tool to ParaLink.",
+            "zh-Hant": "將連線工具更名為 ParaLink。",
+            "zh-Hans": "将连接工具更名为 ParaLink。",
+            "ja": "連携ツールの名前を ParaLink に変更。",
+            "ko": "연결 도구 이름을 ParaLink로 바꿨어요.",
+            "fr": "L’outil de connexion s’appelle désormais ParaLink.",
+            "de": "Das Verbindungswerkzeug in ParaLink umbenannt.",
+            "es": "La herramienta de conexión pasa a llamarse ParaLink.",
+            "it": "Lo strumento di collegamento è stato rinominato ParaLink.",
+            "pt": "A ferramenta de conexão passou a se chamar ParaLink."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added K191 support and a new USB update option.",
+            "zh-Hant": "新增 K191 支援與 USB 更新選項。",
+            "zh-Hans": "新增 K191 支持与 USB 更新选项。",
+            "ja": "K191 への対応と USB 更新オプションを追加。",
+            "ko": "K191 지원과 새 USB 업데이트 옵션을 추가했어요.",
+            "fr": "Prise en charge du K191 et nouvelle option de mise à jour USB.",
+            "de": "K191-Unterstützung und neue USB-Updateoption ergänzt.",
+            "es": "Compatibilidad con K191 y nueva opción de actualización por USB.",
+            "it": "Aggiunti il supporto per K191 e una nuova opzione di aggiornamento USB.",
+            "pt": "Adicionados suporte ao K191 e uma nova opção de atualização por USB."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.107",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Bundled ParaLink v0.1.11.",
+            "zh-Hant": "內附 ParaLink v0.1.11。",
+            "zh-Hans": "内置 ParaLink v0.1.11。",
+            "ja": "ParaLink v0.1.11 を同梱。",
+            "ko": "ParaLink v0.1.11을 포함했어요.",
+            "fr": "Intégration de ParaLink v0.1.11.",
+            "de": "ParaLink v0.1.11 integriert.",
+            "es": "Incluye ParaLink v0.1.11.",
+            "it": "Incluso ParaLink v0.1.11.",
+            "pt": "Inclui ParaLink v0.1.11."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added numbered UART wiring diagrams.",
+            "zh-Hant": "新增標示孔位的 UART 接線圖。",
+            "zh-Hans": "新增标有孔位的 UART 接线图。",
+            "ja": "端子番号付きの UART 配線図を追加。",
+            "ko": "번호가 표시된 UART 배선도를 추가했어요.",
+            "fr": "Ajout de schémas UART numérotés.",
+            "de": "Nummerierte UART-Schaltbilder ergänzt.",
+            "es": "Añadidos diagramas UART numerados.",
+            "it": "Aggiunti schemi UART numerati.",
+            "pt": "Adicionados diagramas UART numerados."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.106",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Corrected planet-specific Special Food names in Neon Planets.",
+            "zh-Hant": "修正 Neon Planets 各星球的特殊食物名稱。",
+            "zh-Hans": "修正 Neon Planets 各星球的特殊食物名称。",
+            "ja": "Neon Planets の星ごとの特別な食べ物の名前を修正。",
+            "ko": "Neon Planets의 행성별 특별 음식 이름을 수정했어요.",
+            "fr": "Correction des noms des aliments spéciaux propres à chaque planète dans Neon Planets.",
+            "de": "Planetenspezifische Spezialfutter-Namen in Neon Planets korrigiert.",
+            "es": "Corregidos los nombres de la comida especial de cada planeta en Neon Planets.",
+            "it": "Corretti i nomi dei cibi speciali di ogni pianeta in Neon Planets.",
+            "pt": "Corrigidos os nomes das comidas especiais de cada planeta em Neon Planets."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.105",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed Neon Planets growth.",
+            "zh-Hant": "修正 Neon Planets 的成長問題。",
+            "zh-Hans": "修正 Neon Planets 的成长问题。",
+            "ja": "Neon Planets の成長を修正。",
+            "ko": "Neon Planets 성장 문제를 수정했어요.",
+            "fr": "Correction de la croissance dans Neon Planets.",
+            "de": "Wachstum in Neon Planets korrigiert.",
+            "es": "Corregido el crecimiento en Neon Planets.",
+            "it": "Corretta la crescita in Neon Planets.",
+            "pt": "Corrigido o crescimento em Neon Planets."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed Neon Planets field graphics.",
+            "zh-Hant": "修正 Neon Planets 的場地圖像。",
+            "zh-Hans": "修正 Neon Planets 的场地图像。",
+            "ja": "Neon Planets のフィールド画像を修正。",
+            "ko": "Neon Planets 필드 그래픽을 수정했어요.",
+            "fr": "Correction des graphismes de terrain dans Neon Planets.",
+            "de": "Gebietsgrafik in Neon Planets korrigiert.",
+            "es": "Corregidos los gráficos de las zonas en Neon Planets.",
+            "it": "Corretta la grafica delle aree in Neon Planets.",
+            "pt": "Corrigidos os gráficos das áreas em Neon Planets."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed six-field gameplay.",
+            "zh-Hant": "修正六場地玩法。",
+            "zh-Hans": "修正六场地玩法。",
+            "ja": "6 フィールドでの動作を修正。",
+            "ko": "6개 필드 플레이를 수정했어요.",
+            "fr": "Correction du jeu à six terrains.",
+            "de": "Spiel mit sechs Gebieten korrigiert.",
+            "es": "Corregido el juego de seis zonas.",
+            "it": "Corretto il gioco con sei aree.",
+            "pt": "Corrigido o jogo com seis áreas."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.104",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Localized character names in ParaLab Menu.",
+            "zh-Hant": "補齊 ParaLab Menu 的多語言角色名稱。",
+            "zh-Hans": "补齐 ParaLab Menu 的多语言角色名称。",
+            "ja": "ParaLab メニューのキャラクター名を各言語に対応。",
+            "ko": "ParaLab 메뉴의 캐릭터 이름을 각 언어에 맞게 표시해요.",
+            "fr": "Traduction des noms des personnages dans le menu ParaLab.",
+            "de": "Figurennamen im ParaLab-Menü lokalisiert.",
+            "es": "Nombres de personajes traducidos en el menú de ParaLab.",
+            "it": "Nomi dei personaggi tradotti nel menu ParaLab.",
+            "pt": "Nomes dos personagens traduzidos no menu do ParaLab."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.103",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added an option for toys to occupy one slot.",
+            "zh-Hant": "新增玩具單格佔位選項。",
+            "zh-Hans": "新增玩具单格占位选项。",
+            "ja": "おもちゃを 1 マスにする設定を追加。",
+            "ko": "장난감 한 칸 배치 옵션을 추가했어요.",
+            "fr": "Option de jouets à une case.",
+            "de": "Einzelfeld-Option für Spielzeug ergänzt.",
+            "es": "Opción para juguetes de una casilla.",
+            "it": "Opzione per giocattoli da una casella.",
+            "pt": "Opção para brinquedos de uma casa."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Remembered the fast UART preference.",
+            "zh-Hant": "記住快速 UART 偏好。",
+            "zh-Hans": "记住快速 UART 偏好。",
+            "ja": "高速 UART の選択を保存。",
+            "ko": "고속 UART 설정을 저장해요.",
+            "fr": "Mémorisation du choix UART rapide.",
+            "de": "Einstellung für schnelles UART gespeichert.",
+            "es": "Se guarda la preferencia de UART rápido.",
+            "it": "Memorizzata la preferenza per UART veloce.",
+            "pt": "Preferência de UART rápido salva."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed text rendering in the on-device Menu.",
+            "zh-Hant": "修正裝置選單文字顯示。",
+            "zh-Hans": "修正设备菜单文字显示。",
+            "ja": "本体メニューの文字表示を修正。",
+            "ko": "기기 메뉴의 글자 표시를 수정했어요.",
+            "fr": "Correction de l’affichage du texte dans le menu de l’appareil.",
+            "de": "Textdarstellung im Gerätemenü korrigiert.",
+            "es": "Corregida la visualización del texto en el menú del dispositivo.",
+            "it": "Corretta la visualizzazione del testo nel menu del dispositivo.",
+            "pt": "Corrigida a exibição do texto no menu do dispositivo."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Localized the outdoor toy interaction warning.",
+            "zh-Hant": "將戶外玩具互動提示翻譯為各語言。",
+            "zh-Hans": "将户外玩具互动提示翻译为各语言。",
+            "ja": "屋外のおもちゃの注意書きを翻訳。",
+            "ko": "야외 장난감 상호작용 안내를 번역했어요.",
+            "fr": "Traduction de l’avertissement sur les jouets d’extérieur.",
+            "de": "Warnhinweis zu Spielzeug im Freien übersetzt.",
+            "es": "Traducido el aviso sobre los juguetes de exterior.",
+            "it": "Tradotto l’avviso sui giocattoli da esterno.",
+            "pt": "Traduzido o aviso sobre brinquedos externos."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.99",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Linked the ParaLink page to its standalone source repository.",
+            "zh-Hant": "ParaLink 頁面改連至獨立的原始碼儲存庫。",
+            "zh-Hans": "ParaLink 页面改为链接到独立的源代码仓库。",
+            "ja": "ParaLink ページに専用ソースリポジトリへのリンクを追加。",
+            "ko": "ParaLink 페이지를 독립 소스 저장소에 연결했어요.",
+            "fr": "La page ParaLink renvoie à son propre dépôt de code source.",
+            "de": "Die ParaLink-Seite mit dem eigenständigen Quellcode-Repository verknüpft.",
+            "es": "La página de ParaLink enlaza a su repositorio de código independiente.",
+            "it": "La pagina ParaLink rimanda al repository sorgente dedicato.",
+            "pt": "A página do ParaLink aponta para seu repositório de código independente."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.98",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added the ParaLink page.",
+            "zh-Hant": "新增 ParaLink 頁面。",
+            "zh-Hans": "新增 ParaLink 页面。",
+            "ja": "ParaLink ページを追加。",
+            "ko": "ParaLink 페이지를 추가했어요.",
+            "fr": "Ajout de la page ParaLink.",
+            "de": "ParaLink-Seite ergänzt.",
+            "es": "Nueva página de ParaLink.",
+            "it": "Nuova pagina ParaLink.",
+            "pt": "Nova página do ParaLink."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added USB firmware updates for H717.",
+            "zh-Hant": "新增 H717 USB 韌體更新。",
+            "zh-Hans": "新增 H717 USB 固件更新。",
+            "ja": "H717 の USB ファームウェア更新に対応。",
+            "ko": "H717 USB 펌웨어 업데이트를 추가했어요.",
+            "fr": "Mises à jour du H717 par USB.",
+            "de": "USB-Firmware-Updates für H717 ergänzt.",
+            "es": "Actualización de firmware del H717 por USB.",
+            "it": "Aggiornamenti firmware USB per H717.",
+            "pt": "Atualizações de firmware do H717 por USB."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added percentage progress to H717 USB firmware updates.",
+            "zh-Hant": "H717 USB 韌體更新新增百分比進度。",
+            "zh-Hans": "H717 USB 固件更新新增百分比进度。",
+            "ja": "H717 の USB ファームウェア更新に進捗率を表示。",
+            "ko": "H717 USB 펌웨어 업데이트 진행률을 퍼센트로 표시해요.",
+            "fr": "Affichage de la progression en pourcentage lors des mises à jour USB du H717.",
+            "de": "Prozentanzeige für USB-Firmware-Updates des H717 ergänzt.",
+            "es": "La actualización USB del H717 muestra el porcentaje de progreso.",
+            "it": "Aggiunta la percentuale di avanzamento agli aggiornamenti USB di H717.",
+            "pt": "As atualizações USB do H717 passaram a exibir o percentual de progresso."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved the Save Editor.",
+            "zh-Hant": "改善存檔編輯器。",
+            "zh-Hans": "改进存档编辑器。",
+            "ja": "セーブエディターを改善。",
+            "ko": "저장 파일 편집기를 개선했어요.",
+            "fr": "Éditeur de sauvegardes amélioré.",
+            "de": "Spielstandeditor verbessert.",
+            "es": "Mejorado el editor de partidas.",
+            "it": "Migliorato l’editor dei salvataggi.",
+            "pt": "Melhorado o editor de saves."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved My Lab workflows.",
+            "zh-Hant": "改善 My Lab 操作流程。",
+            "zh-Hans": "改进 My Lab 操作流程。",
+            "ja": "My Lab の操作手順を改善。",
+            "ko": "My Lab 작업 흐름을 개선했어요.",
+            "fr": "Procédures My Lab améliorées.",
+            "de": "My Lab-Abläufe verbessert.",
+            "es": "Mejorados los flujos de My Lab.",
+            "it": "Migliorate le procedure di My Lab.",
+            "pt": "Melhorados os fluxos do My Lab."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Expanded the multilingual guides.",
+            "zh-Hant": "擴充多語言使用指南。",
+            "zh-Hans": "扩充多语言使用指南。",
+            "ja": "各言語のガイドを拡充。",
+            "ko": "다국어 가이드를 확장했어요.",
+            "fr": "Guides multilingues enrichis.",
+            "de": "Mehrsprachige Anleitungen erweitert.",
+            "es": "Guías multilingües ampliadas.",
+            "it": "Guide multilingue ampliate.",
+            "pt": "Guias multilíngues ampliados."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.96",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Standardized emulator terminology in the interface and guides.",
+            "zh-Hant": "統一介面與指南的模擬器用語。",
+            "zh-Hans": "统一界面与指南的模拟器用语。",
+            "ja": "画面とガイドのエミュレーター表記を統一。",
+            "ko": "인터페이스와 가이드의 에뮬레이터 용어를 통일했어요.",
+            "fr": "Terminologie de l’émulateur harmonisée dans l’interface et les guides.",
+            "de": "Bezeichnung für den Emulator in Oberfläche und Anleitungen vereinheitlicht.",
+            "es": "Terminología del emulador unificada en la interfaz y las guías.",
+            "it": "Terminologia dell’emulatore uniformata nell’interfaccia e nelle guide.",
+            "pt": "Terminologia do emulador padronizada na interface e nos guias."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.95",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed Paradise backup pairing on the first My Lab port installation.",
+            "zh-Hant": "修正首次安裝 My Lab 移植版時的 Paradise 備份配對。",
+            "zh-Hans": "修正首次安装 My Lab 移植版时的 Paradise 备份配对。",
+            "ja": "My Lab 移植版の初回導入時に Paradise のバックアップを関連付ける処理を修正。",
+            "ko": "My Lab 이식판 최초 설치 시 Paradise 백업 연결을 수정했어요.",
+            "fr": "Correction de l’association de la sauvegarde Paradise lors de la première installation du portage de My Lab.",
+            "de": "Zuordnung der Paradise-Sicherung bei der Erstinstallation von My Lab korrigiert.",
+            "es": "Corregida la vinculación de la copia de Paradise al instalar por primera vez la adaptación de My Lab.",
+            "it": "Corretta l’associazione del backup di Paradise alla prima installazione del porting My Lab.",
+            "pt": "Corrigida a associação do backup do Paradise na primeira instalação da versão adaptada de My Lab."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.89",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved compatibility with previously modified My Lab ROMs.",
+            "zh-Hant": "改善已修改過的 My Lab ROM 相容性。",
+            "zh-Hans": "改进已修改过的 My Lab ROM 兼容性。",
+            "ja": "変更済みの My Lab ROM との互換性を改善。",
+            "ko": "수정된 My Lab ROM의 호환성을 개선했어요.",
+            "fr": "Compatibilité accrue avec les ROM My Lab déjà modifiées.",
+            "de": "Kompatibilität mit bereits veränderten My Lab-ROMs verbessert.",
+            "es": "Mejorada la compatibilidad con ROM de My Lab ya modificadas.",
+            "it": "Migliorata la compatibilità con le ROM My Lab già modificate.",
+            "pt": "Melhorada a compatibilidade com ROMs My Lab já modificadas."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.88",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Unified save exports under .sav.",
+            "zh-Hant": "統一使用 .sav 匯出存檔。",
+            "zh-Hans": "统一使用 .sav 导出存档。",
+            "ja": "セーブの出力を .sav に統一。",
+            "ko": "저장 파일 내보내기를 .sav로 통일했어요.",
+            "fr": "Export des sauvegardes unifié en .sav.",
+            "de": "Spielstandexport auf .sav vereinheitlicht.",
+            "es": "Exportación de partidas unificada en .sav.",
+            "it": "Esportazioni dei salvataggi unificate in .sav.",
+            "pt": "Exportações de saves unificadas em .sav."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added section navigation to the mobile Save Editor.",
+            "zh-Hant": "存檔編輯器新增手機版區段導覽。",
+            "zh-Hans": "存档编辑器新增手机版区段导航。",
+            "ja": "モバイルのセーブエディターに項目移動を追加。",
+            "ko": "모바일 저장 파일 편집기에 섹션 이동을 추가했어요.",
+            "fr": "Navigation par section sur mobile.",
+            "de": "Abschnittsnavigation für den mobilen Spielstandeditor ergänzt.",
+            "es": "Navegación por secciones en el editor móvil.",
+            "it": "Navigazione per sezioni nell’editor su mobile.",
+            "pt": "Navegação por seções no editor para celular."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.85",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed Save Editor entries.",
+            "zh-Hant": "修正存檔編輯器項目。",
+            "zh-Hans": "修正存档编辑器项目。",
+            "ja": "セーブエディターの項目を修正。",
+            "ko": "저장 파일 편집기 항목을 수정했어요.",
+            "fr": "Entrées de l’éditeur de sauvegardes corrigées.",
+            "de": "Einträge im Spielstandeditor korrigiert.",
+            "es": "Corregidas entradas del editor de partidas.",
+            "it": "Corrette le voci dell’editor dei salvataggi.",
+            "pt": "Corrigidas entradas do editor de saves."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed Tama File entries.",
+            "zh-Hant": "修正塔麻圖鑑項目。",
+            "zh-Hans": "修正塔麻图鉴项目。",
+            "ja": "たまファイルの項目を修正。",
+            "ko": "타마 도감 항목을 수정했어요.",
+            "fr": "Entrées du Tama File corrigées.",
+            "de": "Einträge im Tama File korrigiert.",
+            "es": "Corregidas entradas del Tama File.",
+            "it": "Corrette le voci del Tama File.",
+            "pt": "Corrigidas entradas do Tama File."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.82",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Shared the My Lab key across tools.",
+            "zh-Hant": "讓 My Lab 工具共用金鑰。",
+            "zh-Hans": "让 My Lab 工具共用密钥。",
+            "ja": "My Lab のキーを共用。",
+            "ko": "My Lab 도구 간에 키를 공유해요.",
+            "fr": "Clé My Lab partagée entre les outils.",
+            "de": "My Lab-Schlüssel zwischen Werkzeugen geteilt.",
+            "es": "Clave de My Lab compartida entre herramientas.",
+            "it": "Chiave My Lab condivisa tra gli strumenti.",
+            "pt": "Chave do My Lab compartilhada entre ferramentas."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Added a My Lab warning before writing.",
+            "zh-Hant": "新增 My Lab 寫入前警示。",
+            "zh-Hans": "新增 My Lab 写入前警告。",
+            "ja": "My Lab の書き込み前に警告を追加。",
+            "ko": "My Lab 쓰기 전 경고를 추가했어요.",
+            "fr": "Avertissement ajouté avant l’écriture de My Lab.",
+            "de": "Warnung vor dem Schreiben von My Lab ergänzt.",
+            "es": "Nuevo aviso antes de escribir My Lab.",
+            "it": "Avviso prima della scrittura di My Lab.",
+            "pt": "Novo aviso antes da gravação do My Lab."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.79",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added the Save Editor.",
+            "zh-Hant": "新增存檔編輯器。",
+            "zh-Hans": "新增存档编辑器。",
+            "ja": "セーブエディターを追加。",
+            "ko": "저장 파일 편집기를 추가했어요.",
+            "fr": "Ajout de l’éditeur de sauvegardes.",
+            "de": "Spielstandeditor ergänzt.",
+            "es": "Nuevo editor de partidas.",
+            "it": "Aggiunto l’editor dei salvataggi.",
+            "pt": "Adicionado o editor de saves."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added a planet-travel option for Neon Planets.",
+            "zh-Hant": "新增 Neon Planets 星球移動選項。",
+            "zh-Hans": "新增 Neon Planets 星球移动选项。",
+            "ja": "Neon Planets の惑星移動オプションを追加。",
+            "ko": "Neon Planets 행성 이동 옵션을 추가했어요.",
+            "fr": "Option de voyage planétaire pour Neon Planets.",
+            "de": "Option für Planetenreisen in Neon Planets ergänzt.",
+            "es": "Opción de viaje entre planetas en Neon Planets.",
+            "it": "Opzione di viaggio tra pianeti in Neon Planets.",
+            "pt": "Opção de viagem entre planetas em Neon Planets."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.72",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added automatic My Lab key search.",
+            "zh-Hant": "新增 My Lab 自動尋找金鑰。",
+            "zh-Hans": "新增 My Lab 自动查找密钥。",
+            "ja": "My Lab キーの自動検索に対応。",
+            "ko": "My Lab 키 자동 검색을 추가했어요.",
+            "fr": "Recherche automatique de la clé My Lab.",
+            "de": "Automatische My Lab-Schlüsselsuche ergänzt.",
+            "es": "Búsqueda automática de la clave de My Lab.",
+            "it": "Ricerca automatica della chiave My Lab.",
+            "pt": "Busca automática da chave My Lab."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added patching for existing My Lab update files.",
+            "zh-Hant": "可修補既有 My Lab 更新檔。",
+            "zh-Hans": "可修补现有 My Lab 更新文件。",
+            "ja": "既存の My Lab 更新ファイルを修正できるように変更。",
+            "ko": "기존 My Lab 업데이트 파일을 패치할 수 있어요.",
+            "fr": "Correction des fichiers de mise à jour My Lab existants.",
+            "de": "Patchen bestehender My Lab-Update-Dateien ergänzt.",
+            "es": "Parcheo de archivos de actualización de My Lab existentes.",
+            "it": "Modifica dei file di aggiornamento My Lab esistenti.",
+            "pt": "Correção de arquivos de atualização existentes do My Lab."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.64",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Separated Jade Forest and Sky resident data.",
+            "zh-Hant": "將 Jade Forest 與天空場地的居民資料分開儲存。",
+            "zh-Hans": "将 Jade Forest 与天空场地的居民数据分开存储。",
+            "ja": "Jade Forest と空フィールドの住民データを分離。",
+            "ko": "Jade Forest와 하늘 필드의 주민 데이터를 분리했어요.",
+            "fr": "Séparation des données des résidents de Jade Forest et du ciel.",
+            "de": "Bewohnerdaten von Jade Forest und Himmelsgebiet getrennt.",
+            "es": "Separados los datos de residentes de Jade Forest y del cielo.",
+            "it": "Separati i dati degli abitanti di Jade Forest e del cielo.",
+            "pt": "Separados os dados dos moradores de Jade Forest e do céu."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.60",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed updates for older My Lab port images.",
+            "zh-Hant": "修正舊版 My Lab 移植 ROM 的更新流程。",
+            "zh-Hans": "修正旧版 My Lab 移植 ROM 的更新流程。",
+            "ja": "旧 My Lab 移植 ROM の更新処理を修正。",
+            "ko": "이전 My Lab 이식 ROM의 업데이트를 수정했어요.",
+            "fr": "Correction de la mise à jour des anciennes ROM du portage My Lab.",
+            "de": "Updates für ältere ROMs der My Lab-Portierung korrigiert.",
+            "es": "Corregida la actualización de ROM antiguas de la adaptación de My Lab.",
+            "it": "Corretti gli aggiornamenti per le vecchie ROM del porting My Lab.",
+            "pt": "Corrigidas as atualizações de ROMs antigas da versão adaptada de My Lab."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.58",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved on-device Menu typography.",
+            "zh-Hant": "改善裝置選單字型。",
+            "zh-Hans": "改进设备菜单字体。",
+            "ja": "本体メニューの文字表示を改善。",
+            "ko": "기기 메뉴 글꼴을 개선했어요.",
+            "fr": "Typographie du menu de l’appareil améliorée.",
+            "de": "Schrift im Gerätemenü verbessert.",
+            "es": "Mejorada la tipografía del menú del dispositivo.",
+            "it": "Migliorata la tipografia del menu del dispositivo.",
+            "pt": "Melhorada a tipografia do menu do dispositivo."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved Flash Tool updates.",
+            "zh-Hant": "改善 Flash Tool 更新流程。",
+            "zh-Hans": "改进 Flash Tool 更新流程。",
+            "ja": "Flash Tool の更新処理を改善。",
+            "ko": "Flash Tool 업데이트를 개선했어요.",
+            "fr": "Mises à jour de Flash Tool améliorées.",
+            "de": "Flash-Tool-Updates verbessert.",
+            "es": "Mejoradas las actualizaciones de Flash Tool.",
+            "it": "Migliorati gli aggiornamenti di Flash Tool.",
+            "pt": "Melhoradas as atualizações do Flash Tool."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.39",
+      "changes": [
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed issues when using all six fields.",
+            "zh-Hant": "修正使用六個場地時的問題。",
+            "zh-Hans": "修正使用六个场地时的问题。",
+            "ja": "6 フィールド利用時の不具合を修正。",
+            "ko": "6개 필드를 사용할 때 생기는 문제를 수정했어요.",
+            "fr": "Correction de problèmes avec les six terrains.",
+            "de": "Fehler bei sechs Gebieten korrigiert.",
+            "es": "Corregidos problemas al usar seis zonas.",
+            "it": "Corretti problemi con le sei aree.",
+            "pt": "Corrigidos problemas ao usar as seis áreas."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Updated translated labels.",
+            "zh-Hant": "更新多語言標籤。",
+            "zh-Hans": "更新多语言标签。",
+            "ja": "各言語のラベルを更新。",
+            "ko": "번역된 레이블을 업데이트했어요.",
+            "fr": "Mise à jour des libellés traduits.",
+            "de": "Übersetzte Beschriftungen aktualisiert.",
+            "es": "Actualizados los textos traducidos.",
+            "it": "Aggiornate le etichette tradotte.",
+            "pt": "Rótulos traduzidos atualizados."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.35",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Extended toy placement to all six fields.",
+            "zh-Hant": "將玩具擺放擴充至全部六個場地。",
+            "zh-Hans": "将玩具摆放扩展至全部六个场地。",
+            "ja": "全 6 フィールドへのおもちゃ配置に対応。",
+            "ko": "6개 필드 모두에서 장난감을 배치할 수 있어요.",
+            "fr": "Placement des jouets étendu aux six terrains.",
+            "de": "Spielzeug kann in allen sechs Gebieten platziert werden.",
+            "es": "Los juguetes se pueden colocar en las seis zonas.",
+            "it": "I giocattoli si possono collocare in tutte e sei le aree.",
+            "pt": "Brinquedos podem ser colocados nas seis áreas."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.33",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added a single conflict choice for a batch of Lab Items.",
+            "zh-Hant": "新增批次套用同一種研究所物品衝突處理方式。",
+            "zh-Hans": "新增批量应用同一种研究所物品冲突处理方式。",
+            "ja": "研究所アイテムの重複時に処理方法を一括指定できるように変更。",
+            "ko": "여러 연구소 아이템이 겹칠 때 같은 처리 방식을 한꺼번에 적용할 수 있어요.",
+            "fr": "Choix unique pour résoudre les conflits d’un lot d’objets du labo.",
+            "de": "Eine Konfliktoption für einen ganzen Stapel Laborobjekte ergänzt.",
+            "es": "Una sola opción para resolver los conflictos de un lote de objetos del laboratorio.",
+            "it": "Un’unica scelta per risolvere i conflitti di un gruppo di oggetti del laboratorio.",
+            "pt": "Uma opção para resolver conflitos de todo um lote de itens do laboratório."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.24",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added Paradise save editing.",
+            "zh-Hant": "新增 Paradise 存檔編輯。",
+            "zh-Hans": "新增 Paradise 存档编辑。",
+            "ja": "Paradise のセーブ編集を追加。",
+            "ko": "Paradise 저장 파일 편집을 추가했어요.",
+            "fr": "Édition des sauvegardes Paradise.",
+            "de": "Bearbeitung von Paradise-Spielständen ergänzt.",
+            "es": "Edición de partidas de Paradise.",
+            "it": "Modifica dei salvataggi di Paradise.",
+            "pt": "Edição de saves do Paradise."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added Paradise care editing.",
+            "zh-Hant": "新增 Paradise 照護編輯。",
+            "zh-Hans": "新增 Paradise 照护编辑。",
+            "ja": "Paradise のお世話の編集を追加。",
+            "ko": "Paradise 돌봄 편집을 추가했어요.",
+            "fr": "Édition des soins dans Paradise.",
+            "de": "Bearbeitung der Pflege in Paradise ergänzt.",
+            "es": "Edición de cuidados en Paradise.",
+            "it": "Modifica delle cure in Paradise.",
+            "pt": "Edição de cuidados no Paradise."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.15",
+      "changes": [
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added Lab Item installation.",
+            "zh-Hant": "新增研究所物品安裝。",
+            "zh-Hans": "新增研究所物品安装。",
+            "ja": "研究所アイテムの導入に対応。",
+            "ko": "연구소 아이템 설치를 추가했어요.",
+            "fr": "Installation des objets du labo.",
+            "de": "Installation von Laborobjekten ergänzt.",
+            "es": "Instalación de objetos del laboratorio.",
+            "it": "Installazione degli oggetti del laboratorio.",
+            "pt": "Instalação de itens do laboratório."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added a review before writing to a device.",
+            "zh-Hant": "新增裝置寫入前檢視。",
+            "zh-Hans": "新增设备写入前审查。",
+            "ja": "本体への書き込み前に確認画面を表示。",
+            "ko": "기기에 쓰기 전 검토 화면을 추가했어요.",
+            "fr": "Récapitulatif avant écriture sur un appareil.",
+            "de": "Schreibvorschau für Geräte ergänzt.",
+            "es": "Revisión antes de escribir en el dispositivo.",
+            "it": "Riepilogo prima della scrittura sul dispositivo.",
+            "pt": "Revisão antes da gravação no dispositivo."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.11",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Localized the analytics consent prompt.",
+            "zh-Hant": "將使用情況統計的同意提示多語言化。",
+            "zh-Hans": "将使用情况统计的同意提示多语言化。",
+            "ja": "利用状況の計測に関する同意画面を各言語に対応。",
+            "ko": "사용 통계 수집 동의 안내를 번역했어요.",
+            "fr": "Traduction de l’invite de consentement aux statistiques d’utilisation.",
+            "de": "Einwilligungsdialog für Nutzungsstatistiken übersetzt.",
+            "es": "Traducido el aviso de consentimiento para estadísticas de uso.",
+            "it": "Tradotta la richiesta di consenso per le statistiche d’uso.",
+            "pt": "Traduzido o aviso de consentimento para estatísticas de uso."
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.7",
+      "changes": [
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Published the web build and its source code.",
+            "zh-Hant": "發佈網頁版和原始碼。",
+            "zh-Hans": "发布网页版和源代码。",
+            "ja": "ウェブ版とソースコードを公開。",
+            "ko": "웹 버전과 소스 코드를 공개했어요.",
+            "fr": "Publication de la version web et de son code source.",
+            "de": "Webversion und Quellcode veröffentlicht.",
+            "es": "Publicación de la versión web y su código fuente.",
+            "it": "Pubblicata la versione web con il codice sorgente.",
+            "pt": "Publicação da versão web e do código-fonte."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Published license notices separately.",
+            "zh-Hant": "將授權聲明單獨公開。",
+            "zh-Hans": "将授权声明单独公开。",
+            "ja": "ライセンス通知を別途公開。",
+            "ko": "라이선스 고지를 별도로 공개했어요.",
+            "fr": "Publication séparée des notices de licence.",
+            "de": "Lizenzhinweise separat veröffentlicht.",
+            "es": "Avisos de licencia publicados por separado.",
+            "it": "Avvisi di licenza pubblicati separatamente.",
+            "pt": "Avisos de licenças publicados separadamente."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added directional wheel navigation to My Lab scenes on Paradise.",
+            "zh-Hant": "讓 Paradise 移植版的 My Lab 場景支援轉輪雙向操作。",
+            "zh-Hans": "让 Paradise 移植版的 My Lab 场景支持转轮双向操作。",
+            "ja": "Paradise 版 My Lab のシーンでダイヤルの両方向操作に対応。",
+            "ko": "Paradise 이식판 My Lab 장면에서 휠을 양방향으로 사용할 수 있어요.",
+            "fr": "Navigation à la molette dans les deux sens dans les scènes de My Lab sur Paradise.",
+            "de": "Navigation in beide Richtungen mit dem Rad in My Lab-Szenen auf Paradise ergänzt.",
+            "es": "Navegación con la rueda en ambas direcciones en escenas de My Lab en Paradise.",
+            "it": "Navigazione con la rotella in entrambe le direzioni nelle scene di My Lab su Paradise.",
+            "pt": "Navegação com a roda nos dois sentidos nas cenas de My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved text wrapping, scene framing, and save transfer for My Lab on Paradise.",
+            "zh-Hant": "改善 Paradise 移植版的文字換行、畫面取景與存檔傳輸。",
+            "zh-Hans": "改进 Paradise 移植版的文字换行、画面取景与存档传输。",
+            "ja": "Paradise 版 My Lab の改行、画面の収まり、セーブ転送を改善。",
+            "ko": "Paradise 이식판 My Lab의 줄바꿈, 화면 배치, 저장 파일 전송을 개선했어요.",
+            "fr": "Amélioration des retours à la ligne, du cadrage et du transfert de sauvegardes de My Lab sur Paradise.",
+            "de": "Zeilenumbrüche, Bildausschnitt und Spielstandtransfer für My Lab auf Paradise verbessert.",
+            "es": "Mejorados los saltos de línea, el encuadre y la transferencia de partidas de My Lab en Paradise.",
+            "it": "Migliorati il testo a capo, l’inquadratura e il trasferimento dei salvataggi di My Lab su Paradise.",
+            "pt": "Melhorados a quebra de texto, o enquadramento e a transferência de saves de My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Removed the Display Test option from the port’s Menu.",
+            "zh-Hant": "移除移植版選單的顯示測試選項。",
+            "zh-Hans": "移除移植版菜单的显示测试选项。",
+            "ja": "移植版メニューから表示テストを削除。",
+            "ko": "이식판 메뉴에서 화면 테스트 옵션을 제거했어요.",
+            "fr": "Suppression du test d’affichage du menu du portage.",
+            "de": "Anzeigetest aus dem Menü der Portierung entfernt.",
+            "es": "Eliminada la prueba de pantalla del menú de la adaptación.",
+            "it": "Rimosso il test dello schermo dal menu del porting.",
+            "pt": "Removido o teste de tela do menu da versão adaptada."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Reduced clicking sounds during screen transitions on Paradise.",
+            "zh-Hant": "改善 Paradise 切換畫面時的喀聲。",
+            "zh-Hans": "改善 Paradise 切换画面时的咔声。",
+            "ja": "Paradise で画面切替時のクリック音を低減。",
+            "ko": "Paradise 화면 전환 시 잡음을 줄였어요.",
+            "fr": "Réduction des clics lors des changements d’écran sur Paradise.",
+            "de": "Knackgeräusche bei Bildschirmwechseln auf Paradise reduziert.",
+            "es": "Reducidos los chasquidos al cambiar de pantalla en Paradise.",
+            "it": "Ridotti gli scatti audio durante i cambi di schermata su Paradise.",
+            "pt": "Reduzidos os estalos nas transições de tela no Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Integrated screen-fit corrections for the smaller Paradise display.",
+            "zh-Hant": "整合適用於 Paradise 較小螢幕的畫面修正。",
+            "zh-Hans": "整合适用于 Paradise 较小屏幕的画面修正。",
+            "ja": "小さい Paradise 画面に合わせる表示補正を統合。",
+            "ko": "더 작은 Paradise 화면에 맞춘 보정을 통합했어요.",
+            "fr": "Intégration des corrections d’affichage pour le petit écran de Paradise.",
+            "de": "Bildanpassungen für das kleinere Paradise-Display integriert.",
+            "es": "Integrados los ajustes para la pantalla más pequeña de Paradise.",
+            "it": "Integrate le correzioni per lo schermo più piccolo di Paradise.",
+            "pt": "Integrados os ajustes para a tela menor do Paradise."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed audible clicks on muted notes in the Paradise port.",
+            "zh-Hant": "修正 Paradise 移植版播放靜音音符時的喀聲。",
+            "zh-Hans": "修正 Paradise 移植版播放静音音符时的咔声。",
+            "ja": "Paradise 移植版で無音の音符がクリック音を出す問題を修正。",
+            "ko": "Paradise 이식판에서 무음 음표에 잡음이 나던 문제를 수정했어요.",
+            "fr": "Correction des clics audibles sur les notes muettes dans le portage Paradise.",
+            "de": "Knackgeräusche bei stummen Noten in der Paradise-Portierung behoben.",
+            "es": "Corregidos los chasquidos de notas silenciadas en la adaptación a Paradise.",
+            "it": "Corretti gli scatti audio delle note mute nel porting Paradise.",
+            "pt": "Corrigidos os estalos de notas silenciadas na versão adaptada para Paradise."
+          }
+        },
+        {
+          "kind": "bug",
+          "text": {
+            "en": "Fixed the brief screen flash when the Paradise port wakes.",
+            "zh-Hant": "修正 Paradise 移植版喚醒時的短暫閃屏。",
+            "zh-Hans": "修正 Paradise 移植版唤醒时的短暂闪屏。",
+            "ja": "Paradise 移植版が復帰時に一瞬光る問題を修正。",
+            "ko": "Paradise 이식판에서 절전 해제 시 화면이 잠깐 번쩍이던 문제를 수정했어요.",
+            "fr": "Correction du bref flash de l’écran au réveil du portage Paradise.",
+            "de": "Kurzes Aufblitzen beim Aufwachen der Paradise-Portierung behoben.",
+            "es": "Corregido el destello breve al despertar la adaptación a Paradise.",
+            "it": "Corretto il breve lampo dello schermo al risveglio del porting Paradise.",
+            "pt": "Corrigido o breve clarão ao despertar a versão adaptada para Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Improved screen sleep for My Lab on Paradise.",
+            "zh-Hant": "改善 My Lab 移植版的螢幕休眠。",
+            "zh-Hans": "改善 My Lab 移植版的屏幕休眠。",
+            "ja": "Paradise 版 My Lab の画面スリープを改善。",
+            "ko": "Paradise 이식판 My Lab의 화면 절전 동작을 개선했어요.",
+            "fr": "Mise en veille de l’écran améliorée pour My Lab sur Paradise.",
+            "de": "Display-Ruhemodus für My Lab auf Paradise verbessert.",
+            "es": "Mejorada la suspensión de pantalla de My Lab en Paradise.",
+            "it": "Migliorata la sospensione dello schermo di My Lab su Paradise.",
+            "pt": "Melhorada a suspensão da tela de My Lab no Paradise."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "Added My Lab firmware porting to Paradise.",
+            "zh-Hant": "新增將 My Lab 韌體移植至 Paradise 的功能。",
+            "zh-Hans": "新增将 My Lab 固件移植到 Paradise 的功能。",
+            "ja": "My Lab ファームウェアの Paradise への移植機能を追加。",
+            "ko": "My Lab 펌웨어를 Paradise에 이식하는 기능을 추가했어요.",
+            "fr": "Ajout du portage du micrologiciel My Lab vers Paradise.",
+            "de": "Portierung der My Lab-Firmware auf Paradise ergänzt.",
+            "es": "Añadida la adaptación del firmware de My Lab a Paradise.",
+            "it": "Aggiunto il porting del firmware My Lab su Paradise.",
+            "pt": "Adicionada a adaptação do firmware My Lab para Paradise."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Localized the Workspace and extended My Lab update tools.",
+            "zh-Hant": "將工作區多語言化，並擴充 My Lab 更新工具。",
+            "zh-Hans": "将工作区多语言化，并扩充 My Lab 更新工具。",
+            "ja": "ワークスペースの翻訳と My Lab 更新ツールの拡充。",
+            "ko": "작업 공간을 번역하고 My Lab 업데이트 도구를 확장했어요.",
+            "fr": "Traduction de l’espace de travail et extension des outils de mise à jour de My Lab.",
+            "de": "Arbeitsbereich lokalisiert und My Lab-Update-Werkzeuge erweitert.",
+            "es": "Espacio de trabajo traducido y herramientas de actualización de My Lab ampliadas.",
+            "it": "Area di lavoro tradotta e strumenti di aggiornamento My Lab ampliati.",
+            "pt": "Área de trabalho traduzida e ferramentas de atualização do My Lab ampliadas."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Bundled the item catalog and improved localized item editing.",
+            "zh-Hant": "內附道具目錄，並改善多語言道具編輯。",
+            "zh-Hans": "内置道具目录，并改进多语言道具编辑。",
+            "ja": "アイテム一覧を同梱し、各言語のアイテム編集を改善。",
+            "ko": "아이템 목록을 포함하고 다국어 아이템 편집을 개선했어요.",
+            "fr": "Catalogue d’objets intégré et édition multilingue améliorée.",
+            "de": "Objektkatalog integriert und Bearbeitung in mehreren Sprachen verbessert.",
+            "es": "Catálogo de objetos integrado y edición multilingüe mejorada.",
+            "it": "Catalogo degli oggetti incluso e modifica multilingue migliorata.",
+            "pt": "Catálogo de itens incluído e edição multilíngue aprimorada."
+          }
+        },
+        {
+          "kind": "improvement",
+          "text": {
+            "en": "Redesigned the workspace and expanded device transfers and My Lab flashing tools.",
+            "zh-Hant": "重新設計工作區，擴充裝置傳輸與 My Lab 刷寫工具。",
+            "zh-Hans": "重新设计工作区，扩充设备传输与 My Lab 刷写工具。",
+            "ja": "ワークスペースを刷新し、本体への転送と My Lab 書き込みツールを拡充。",
+            "ko": "작업 공간을 개편하고 기기 전송과 My Lab 플래시 도구를 확장했어요.",
+            "fr": "Espace de travail remanié et outils de transfert et de flashage My Lab enrichis.",
+            "de": "Arbeitsbereich überarbeitet und Gerätetransfers sowie My Lab-Flash-Werkzeuge erweitert.",
+            "es": "Espacio de trabajo rediseñado y herramientas de transferencia y flasheo de My Lab ampliadas.",
+            "it": "Area di lavoro ridisegnata e strumenti di trasferimento e scrittura My Lab ampliati.",
+            "pt": "Área de trabalho reformulada e ferramentas de transferência e gravação My Lab ampliadas."
+          }
+        },
+        {
+          "kind": "feature",
+          "text": {
+            "en": "First ParaLab release with a fix for My Lab’s SD card support.",
+            "zh-Hant": "ParaLab 首版，修正 My Lab 的記憶卡支援。",
+            "zh-Hans": "ParaLab 首版，修正 My Lab 的存储卡支持。",
+            "ja": "ParaLab の初版。My Lab の SD カード対応を修正。",
+            "ko": "ParaLab 첫 버전에서 My Lab의 SD 카드 지원을 수정했어요.",
+            "fr": "Première version de ParaLab avec une correction de la prise en charge des cartes SD de My Lab.",
+            "de": "Erste ParaLab-Version mit korrigierter SD-Karten-Unterstützung für My Lab.",
+            "es": "Primera versión de ParaLab con una corrección de tarjetas SD de My Lab.",
+            "it": "Prima versione di ParaLab con una correzione per le schede SD di My Lab.",
+            "pt": "Primeira versão do ParaLab com uma correção para cartões SD do My Lab."
+          }
+        }
+      ]
+    }
+  ],
+  "pending": []
+}
