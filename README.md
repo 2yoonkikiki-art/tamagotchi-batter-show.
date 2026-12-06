@@ -1,6 +1,6 @@
-# Tamagotchi Paradise tools
+# NEW TAMAGOTCHI PARDISE
 
-A browser-based Tamagotchi Paradise ROM lab, built from the open-source [ParaLab](https://github.com/x43x61x69/ParaLab) project. ParaLab's workspace, sprite/reference tools, ROM editors, Lab Items, save tools, translation utility, device console, menu and firmware tools are included. ROMs and saves stay in the browser unless the user explicitly chooses a device connection feature.
+**NEW TAMAGOTCHI PARDISE** is a browser-based Tamagotchi Paradise ROM lab, built from the open-source [ParaLab](https://github.com/x43x61x69/ParaLab) project. Its workspace, sprite/reference tools, ROM editors, Lab Items, save tools, translation utility, device console, menu and firmware tools are included. ROMs and saves stay in the browser unless the user explicitly chooses a device connection feature.
 
 The hosted site is built from `ParaLab/` and deployed with GitHub Pages on pushes to `main` (Pages must use GitHub Actions in repository settings).
 
